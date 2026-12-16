@@ -81,6 +81,9 @@ jobs:
               foreach ($line in $lines) { Write-Host "::error::$($line.Line.Trim().Replace('%', '%25'))" }
               exit 1
             }
+            $ecc = Join-Path (Get-Location).Path 'Ecc/Release/Ecc.exe'
+            if (-not (Test-Path $ecc)) { throw "ECC executable not found at $ecc" }
+            $env:PATH = "$(Split-Path $ecc);$env:PATH"
           }
           msbuild '${{ matrix.solution }}' /m /t:Build /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$output/" "/flp:logfile=$logs\build.log;verbosity=normal" "/bl:$logs\build.binlog"
           $buildExitCode = $LASTEXITCODE
