@@ -50,6 +50,15 @@ jobs:
           $boostRoot = Get-ChildItem $destination -Directory | Select-Object -First 1 -ExpandProperty FullName
           if (-not (Test-Path (Join-Path $boostRoot 'boost/format.hpp'))) { throw 'Boost headers not found' }
           "CL=/I`"$boostRoot`" $env:CL" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Install log4cxx for server
+        if: matrix.component == 'server'
+        shell: pwsh
+        run: |
+          & "$env:VCPKG_INSTALLATION_ROOT/vcpkg.exe" install log4cxx:x86-windows-static --clean-after-build
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $installed = Join-Path $env:VCPKG_INSTALLATION_ROOT 'installed/x86-windows-static'
+          "CL=$env:CL /I`"$installed/include`"" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "LINK=/LIBPATH:`"$installed/debug/lib`" $env:LINK" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Build with the runner's Visual C++ toolset
         shell: pwsh
         working-directory: source
@@ -59,9 +68,11 @@ jobs:
           New-Item -ItemType Directory -Force $output, $logs | Out-Null
           $env:ENGINE_DIR = (Get-Location).Path
           if ('${{ matrix.component }}' -eq 'client') {
-            $env:CL = "/DYY_NO_UNISTD_H $env:CL"
             $tools = Join-Path $env:RUNNER_TEMP 'ecc-tool'
             New-Item -ItemType Directory -Force $tools | Out-Null
+            # The bundled flex emits a POSIX header; this shim exposes its Windows equivalents.
+            Set-Content -Path (Join-Path $tools 'unistd.h') -Value "#pragma once`n#include <io.h>`n#include <process.h>"
+            $env:CL = "/I`"$tools`" $env:CL"
             $env:PATH = "$(Join-Path (Get-Location).Path 'execute');$tools;$env:PATH"
             $env:BISON_PKGDATADIR = Join-Path (Get-Location).Path 'execute/bison'
             msbuild 'Ecc/Ecc_2010.vcxproj' /m /t:Build /p:Configuration=Release /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$tools/" "/flp:logfile=$logs/build.log;verbosity=normal"
