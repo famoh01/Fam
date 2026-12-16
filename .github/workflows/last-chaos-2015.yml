@@ -47,7 +47,18 @@ jobs:
           New-Item -ItemType Directory -Force $output, $logs | Out-Null
           $env:ENGINE_DIR = (Get-Location).Path
           msbuild '${{ matrix.solution }}' /m /t:Build /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$output/" "/flp:logfile=$logs\build.log;verbosity=normal" "/bl:$logs\build.binlog"
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $buildExitCode = $LASTEXITCODE
+          if ($buildExitCode -ne 0) {
+            $logFile = Join-Path $logs 'build.log'
+            if (Test-Path $logFile) {
+              $errors = @(Select-String -Path $logFile -Pattern '(: error |error [A-Z]+[0-9]+:| MSB[0-9]+:)' | Select-Object -First 20)
+              foreach ($errorLine in $errors) {
+                $message = $errorLine.Line.Trim().Replace('%', '%25').Replace("`r", '%0D').Replace("`n", '%0A')
+                Write-Host "::error::$message"
+              }
+            }
+            exit $buildExitCode
+          }
       - name: Upload build logs
         if: always()
         uses: actions/upload-artifact@v4
