@@ -38,6 +38,24 @@ jobs:
           persist-credentials: false
       - name: Add MSBuild to PATH
         uses: microsoft/setup-msbuild@v2
+      - name: Remove unavailable developer-local property sheet references
+        if: matrix.component == 'server'
+        shell: pwsh
+        working-directory: source
+        run: |
+          # The upstream checkout references a property sheet on its author's PC.
+          # Remove only that import in this disposable checkout, preserving bytes.
+          $encoding = [System.Text.Encoding]::GetEncoding('iso-8859-1')
+          $changed = 0
+          Get-ChildItem -Recurse -Filter '*.vcxproj' | ForEach-Object {
+            $original = $encoding.GetString([IO.File]::ReadAllBytes($_.FullName))
+            $updated = [regex]::Replace($original, '<Import Project="[^"]*server1\.props"\s*/>', '<!-- unavailable upstream developer-local server1.props -->')
+            if ($updated -ne $original) {
+              [IO.File]::WriteAllBytes($_.FullName, $encoding.GetBytes($updated))
+              $changed++
+            }
+          }
+          Write-Host "Removed missing server1.props imports from $changed project files. Its original settings are unavailable."
       - name: Install Boost 1.60 headers
         shell: pwsh
         run: |
