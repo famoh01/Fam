@@ -38,13 +38,12 @@ jobs:
           persist-credentials: false
       - name: Add MSBuild to PATH
         uses: microsoft/setup-msbuild@v2
-      - name: Install Boost headers for server
-        if: matrix.component == 'server'
+      - name: Install Boost 1.58 headers
         shell: pwsh
         run: |
-          $archive = Join-Path $env:RUNNER_TEMP 'boost.7z'
+          $archive = Join-Path $env:RUNNER_TEMP 'boost.zip'
           $destination = Join-Path $env:RUNNER_TEMP 'boost'
-          Invoke-WebRequest 'https://github.com/boostorg/boost/releases/download/boost-1.85.0/boost-1.85.0-b2-nodocs.7z' -OutFile $archive
+          Invoke-WebRequest 'https://archives.boost.io/release/1.58.0/source/boost_1_58_0.zip' -OutFile $archive
           7z x $archive "-o$destination" -y | Out-Null
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $boostRoot = Get-ChildItem $destination -Directory | Select-Object -First 1 -ExpandProperty FullName
@@ -57,7 +56,8 @@ jobs:
           & "$env:VCPKG_INSTALLATION_ROOT/vcpkg.exe" install log4cxx:x86-windows-static --clean-after-build
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $installed = Join-Path $env:VCPKG_INSTALLATION_ROOT 'installed/x86-windows-static'
-          "CL=$env:CL /I`"$installed/include`"" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          $mysqlHeaders = Join-Path $env:GITHUB_WORKSPACE 'source/CommonLib/MySQL'
+          "CL=$env:CL /I`"$installed/include`" /I`"$mysqlHeaders`"" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           "LINK=/LIBPATH:`"$installed/debug/lib`" $env:LINK" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Build with the runner's Visual C++ toolset
         shell: pwsh
