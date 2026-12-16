@@ -38,6 +38,18 @@ jobs:
           persist-credentials: false
       - name: Add MSBuild to PATH
         uses: microsoft/setup-msbuild@v2
+      - name: Install Boost headers for server
+        if: matrix.component == 'server'
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'boost.7z'
+          $destination = Join-Path $env:RUNNER_TEMP 'boost'
+          Invoke-WebRequest 'https://github.com/boostorg/boost/releases/download/boost-1.85.0/boost-1.85.0-b2-nodocs.7z' -OutFile $archive
+          7z x $archive "-o$destination" -y | Out-Null
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $boostRoot = Get-ChildItem $destination -Directory | Select-Object -First 1 -ExpandProperty FullName
+          if (-not (Test-Path (Join-Path $boostRoot 'boost/format.hpp'))) { throw 'Boost headers not found' }
+          "INCLUDE=$boostRoot;$env:INCLUDE" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Build with the runner's Visual C++ toolset
         shell: pwsh
         working-directory: source
@@ -46,6 +58,18 @@ jobs:
           $logs = Join-Path $env:RUNNER_TEMP '${{ matrix.component }}-logs'
           New-Item -ItemType Directory -Force $output, $logs | Out-Null
           $env:ENGINE_DIR = (Get-Location).Path
+          if ('${{ matrix.component }}' -eq 'client') {
+            $tools = Join-Path $env:RUNNER_TEMP 'ecc-tool'
+            New-Item -ItemType Directory -Force $tools | Out-Null
+            $env:PATH = "$(Join-Path (Get-Location).Path 'execute');$tools;$env:PATH"
+            $env:BISON_PKGDATADIR = Join-Path (Get-Location).Path 'execute/bison'
+            msbuild 'Ecc/Ecc_2010.vcxproj' /m /t:Build /p:Configuration=Release /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$tools/" "/flp:logfile=$logs/build.log;verbosity=normal"
+            if ($LASTEXITCODE -ne 0) {
+              $lines = @(Select-String -Path "$logs/build.log" -Pattern '(: error |error [A-Z]+[0-9]+:| MSB[0-9]+:)' | Select-Object -First 20)
+              foreach ($line in $lines) { Write-Host "::error::$($line.Line.Trim().Replace('%', '%25'))" }
+              exit 1
+            }
+          }
           msbuild '${{ matrix.solution }}' /m /t:Build /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$output/" "/flp:logfile=$logs\build.log;verbosity=normal" "/bl:$logs\build.binlog"
           $buildExitCode = $LASTEXITCODE
           if ($buildExitCode -ne 0) {
