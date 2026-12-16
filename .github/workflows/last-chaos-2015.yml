@@ -49,7 +49,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $boostRoot = Get-ChildItem $destination -Directory | Select-Object -First 1 -ExpandProperty FullName
           if (-not (Test-Path (Join-Path $boostRoot 'boost/format.hpp'))) { throw 'Boost headers not found' }
-          "INCLUDE=$boostRoot;$env:INCLUDE" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "CL=/I`"$boostRoot`" $env:CL" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Build with the runner's Visual C++ toolset
         shell: pwsh
         working-directory: source
@@ -59,6 +59,7 @@ jobs:
           New-Item -ItemType Directory -Force $output, $logs | Out-Null
           $env:ENGINE_DIR = (Get-Location).Path
           if ('${{ matrix.component }}' -eq 'client') {
+            $env:CL = "/DYY_NO_UNISTD_H $env:CL"
             $tools = Join-Path $env:RUNNER_TEMP 'ecc-tool'
             New-Item -ItemType Directory -Force $tools | Out-Null
             $env:PATH = "$(Join-Path (Get-Location).Path 'execute');$tools;$env:PATH"
