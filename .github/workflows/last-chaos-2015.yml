@@ -1,0 +1,68 @@
+name: Last Chaos June 2015 Windows build (experimental)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'arena/3db56ee0-fam'
+    paths:
+      - '.github/workflows/last-chaos-2015.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.component }} (Win32 Debug)
+    runs-on: windows-2022
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - component: client
+            repository: openlastchaos/lastchaos-source-client
+            ref: da2f636dc6fdb6100b6c831fc15d37fd1d4e0341
+            solution: Build_2010.sln
+          - component: server
+            repository: openlastchaos/lastchaos-source-server
+            ref: a8074795daec52a8f5b1798fec061cb4026f33b2
+            solution: Server.sln
+    steps:
+      - name: Check out upstream June 2015 source
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.ref }}
+          path: source
+          persist-credentials: false
+      - name: Add MSBuild to PATH
+        uses: microsoft/setup-msbuild@v2
+      - name: Build with the runner's Visual C++ toolset
+        shell: pwsh
+        working-directory: source
+        run: |
+          $output = Join-Path $env:RUNNER_TEMP '${{ matrix.component }}-output'
+          $logs = Join-Path $env:RUNNER_TEMP '${{ matrix.component }}-logs'
+          New-Item -ItemType Directory -Force $output, $logs | Out-Null
+          $env:ENGINE_DIR = (Get-Location).Path
+          msbuild '${{ matrix.solution }}' /m /t:Build /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 "/p:OutDir=$output/" "/flp:logfile=$logs\build.log;verbosity=normal" "/bl:$logs\build.binlog"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: last-chaos-2015-${{ matrix.component }}-logs
+          path: ${{ runner.temp }}/${{ matrix.component }}-logs/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Upload generated binaries
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: last-chaos-2015-${{ matrix.component }}-win32-debug
+          path: |
+            ${{ runner.temp }}/${{ matrix.component }}-output/**/*.exe
+            ${{ runner.temp }}/${{ matrix.component }}-output/**/*.dll
+          if-no-files-found: error
+          retention-days: 7
