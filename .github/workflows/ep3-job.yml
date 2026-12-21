@@ -35,13 +35,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: /tmp/ep3-cache/EP3.rar
-          key: ep3-rar-11svGpon4LQqsXknQ9BnnR0Urn-5mUYOu-1854539223-v1
+          key: ep3-rar-11svGpon4LQqsXknQ9BnnR0Urn-5mUYOu-1854539223-v2
 
       - name: Restore workspace cache
         uses: actions/cache@v4
         with:
           path: /tmp/ws-cache
-          key: ws-cache-v1-15c8
+          key: ws-cache-v2-18f4
           restore-keys: |
             ws-cache-
 
