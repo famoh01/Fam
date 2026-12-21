@@ -1,5 +1,0 @@
-just create another table to RanUser
-TB_CC_IP then create data column
-id as primary
-CC_CLASS as varchar(50)
-CC_IP as varchar(50)

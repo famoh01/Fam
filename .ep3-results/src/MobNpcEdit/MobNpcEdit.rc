@@ -1,0 +1,572 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\MobNpcEdit.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\MobNpcEdit.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "About MobNpcEdit"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "MobNpcEdit Version 1.0",IDC_STATIC,40,10,119,8,
+                    SS_NOPREFIX
+    LTEXT           "Copyright (C) 2012",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,16,WS_GROUP
+END
+
+IDD_MOBNPCEDIT_DIALOG DIALOGEX 0, 0, 734, 401
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_POPUP | 
+    WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "MobNpcEdit"
+MENU IDR_MENU_MAINFRAME
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "CSV Save",IDC_BTN_CSV_SAVE,7,20,41,14
+    PUSHBUTTON      "CSV Load",IDC_BTN_CSV_LOAD,55,20,41,14
+    PUSHBUTTON      "Data Synchronization",IDC_BUTTON_UPDATE_SYNC,147,20,84,
+                    14
+    PUSHBUTTON      "String Table Reload",IDC_BUTTON_RELOAD_STRTBL,237,20,84,
+                    14
+    PUSHBUTTON      "String Table Sync",IDC_BUTTON_STRTB_SYNC,327,20,84,14,
+                    WS_DISABLED
+    GROUPBOX        "",IDC_STATIC_CONTROL,7,43,720,300
+END
+
+IDD_CROWTREE_DIALOG DIALOGEX 0, 0, 720, 300
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_TREE_CROW,"SysTreeView32",TVS_HASBUTTONS | 
+                    TVS_HASLINES | TVS_LINESATROOT | TVS_NOTOOLTIPS | 
+                    WS_TABSTOP,7,7,706,286,WS_EX_STATICEDGE
+END
+
+IDD_CROWDATA_DIALOG DIALOGEX 0, 0, 720, 300
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "ID",IDC_STATIC,14,12,8,8
+    LTEXT           "Name",IDC_STATIC,14,27,19,8
+    LTEXT           "Class",IDC_STATIC,14,43,18,8
+    LTEXT           "Npc/Mob",IDC_STATIC,14,58,29,8
+    LTEXT           "Bright",IDC_STATIC,14,73,20,8
+    LTEXT           "PET TYPE",IDC_STATIC,14,88,31,8
+    LTEXT           "Level",IDC_STATIC,14,113,18,8
+    LTEXT           "MP",IDC_STATIC,14,144,10,8
+    LTEXT           "SP",IDC_STATIC,14,158,9,8
+    LTEXT           "HP",IDC_STATIC,14,128,10,8
+    LTEXT           "GenTime(S)",IDC_STATIC,102,113,38,8
+    LTEXT           "Recovery Rate",IDC_STATIC,102,128,49,8
+    LTEXT           "Recovery Rate",IDC_STATIC,102,143,49,8
+    LTEXT           "Recovery Rate",IDC_STATIC,102,158,49,8
+    LTEXT           "Avoidance Rate",IDC_STATIC,14,176,52,8
+    LTEXT           "View Distance",IDC_STATIC,14,192,45,8
+    LTEXT           "Hit Rate",IDC_STATIC,131,176,27,8
+    LTEXT           "Defense",IDC_STATIC,131,192,28,8
+    GROUPBOX        "Resistance Value",IDC_STATIC_CROW_RESVALUE,14,206,194,
+                    57
+    LTEXT           "Fire",IDC_STATIC,23,217,13,8
+    LTEXT           "Electricity",IDC_STATIC,23,233,32,8
+    LTEXT           "Spirit",IDC_STATIC,23,249,17,8
+    LTEXT           "Ice",IDC_STATIC,114,217,11,8
+    LTEXT           "Posion",IDC_STATIC,114,233,22,8
+    GROUPBOX        "Option",IDC_STATIC_CROW_NEEDOPT,214,10,205,96
+    LTEXT           "Move Type",IDC_STATIC,215,114,36,8
+    LTEXT           "Walk Speed",IDC_STATIC,215,130,38,8
+    LTEXT           "Add Exp",IDC_STATIC,215,147,28,8
+    LTEXT           "Gen. Money",IDC_STATIC,215,163,40,8
+    LTEXT           "Gen.Item",IDC_STATIC,215,180,31,8
+    LTEXT           "Floating Height",IDC_STATIC,318,114,49,8
+    LTEXT           "Gen. Rate",IDC_STATIC,332,164,34,8
+    LTEXT           "Gen. Rate",IDC_STATIC,332,180,34,8
+    GROUPBOX        "Mob Link",IDC_STATIC_CROW_NEEDACT,425,10,205,48
+    LTEXT           "Mob ID",IDC_STATIC,496,20,24,8
+    LTEXT           "Scale",IDC_STATIC,431,40,18,8
+    LTEXT           "Body Radius",IDC_STATIC,428,66,40,8
+    EDITTEXT        IDC_EDIT_CROW_MID,52,9,76,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    EDITTEXT        IDC_EDIT_CROW_SID,131,9,76,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    EDITTEXT        IDC_EDIT_CROW_NAMECODE,52,25,76,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    EDITTEXT        IDC_EDIT_CROW_NAME,131,25,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_LEVEL,37,110,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_HP,37,125,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_MP,37,140,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_SP,37,155,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENTIME,156,110,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_HPREC,156,125,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_MPREC,156,140,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_SPREC,156,155,51,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_AVOID,67,173,52,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_HIT,168,173,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_VIEWRANGE,67,189,52,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_DEF,168,189,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_RESFIRE,63,214,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_RESELE,63,230,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_RESSPI,63,246,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_RESICE,138,214,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_RESPOI,138,230,40,14,ES_AUTOHSCROLL
+    CONTROL         "Boss Mob",IDC_CHECK_CROW_BOSS,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,220,20,46,10
+    CONTROL         "Ignore Shock",IDC_CHECK_CROW_IGNORESHOCK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,220,33,58,10
+    CONTROL         "AutoDropOut",IDC_CHECK_CROW_AUTODROP,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,220,48,59,10
+    CONTROL         "Transparency",IDC_CHECK_CROW_INVIS,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,220,62,60,10
+    CONTROL         "When you attack the enemy near the reaction",
+                    IDC_CHECK_CROW_TARSHORT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,220,76,164,10
+    CONTROL         "Attack then overlap",IDC_CHECK_CROW_KNOCK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,220,90,79,10
+    CONTROL         "Obstacle",IDC_CHECK_CROW_BARRIER,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,284,20,44,10
+    CONTROL         "Position Fixing",IDC_CHECK_CROW_POSHOLD,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,284,33,61,10
+    CONTROL         "Transparency Verify",IDC_CHECK_CROW_RECVIS,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,284,62,81,10
+    CONTROL         "CD Certification",IDC_CHECK_CROW_CDCERTIFY,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,347,20,66,10
+    CONTROL         "Direction Fixing",IDC_CHECK_CROW_DIRHOLD,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,347,33,65,10
+    CONTROL         "Gen. Notice",IDC_CHECK_CROW_BUSUNIT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,347,47,53,10
+    EDITTEXT        IDC_EDIT_CROW_LIVETIME,284,45,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_CROW_MOVETYPE,259,112,55,86,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_CROW_FHEIGHT,367,111,52,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_WALK,259,128,54,14,ES_AUTOHSCROLL
+    CONTROL         "Run Speed",IDC_CHECK_CROW_RUN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,317,130,51,10
+    EDITTEXT        IDC_EDIT_CROW_RUN,367,128,52,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_BONUSEXP,259,144,160,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENMONEY,259,161,69,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENMONRATE,367,161,52,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENITEMMID,259,178,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENITEMSID,296,178,32,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_GENITEMRATE,367,178,52,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Item Gen.",IDC_BUTTON_CROW_ITEMFILE,215,212,55,14
+    EDITTEXT        IDC_EDIT_CROW_ITEMFILE,276,212,143,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "QBox Gen.",IDC_BUTTON_CROW_QBOXFILE,215,230,55,14
+    EDITTEXT        IDC_EDIT_SCHOOLREQ,249,268,122,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_BODYRAD,513,63,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Skin File",IDC_BUTTON_CROW_SKINFILE,426,80,81,14
+    EDITTEXT        IDC_EDIT_CROW_SKINFILE,513,80,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Conversation File",IDC_BUTTON_CROW_TALKFILE,426,98,81,
+                    14
+    EDITTEXT        IDC_EDIT_CROW_TALKFILE,513,98,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Sale List 1",IDC_BUTTON_CROW_SALEFILE1,426,119,81,14
+    EDITTEXT        IDC_EDIT_CROW_SALEFILE1,513,119,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Sale List 2",IDC_BUTTON_CROW_SALEFILE2,426,136,81,14
+    EDITTEXT        IDC_EDIT_CROW_SALEFILE2,513,136,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Sale List 3",IDC_BUTTON_CROW_SALEFILE3,426,154,81,14
+    EDITTEXT        IDC_EDIT_CROW_SALEFILE3,513,154,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Birth Effect",IDC_BUTTON_CROW_BIRTHEFF,426,174,81,14
+    EDITTEXT        IDC_EDIT_CROW_BIRTHEFF,513,174,117,14,ES_AUTOHSCROLL
+    CONTROL         "When Dying. Disappearance ( Effect Alternate )",
+                    IDC_CHECK_CROW_AFTERFALL,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,426,194,169,10
+    PUSHBUTTON      "Death Effect",IDC_BUTTON_CROW_KILLEFF,426,208,81,14
+    EDITTEXT        IDC_EDIT_CROW_KILLEFF,513,208,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Hit Effect",IDC_BUTTON_CROW_BLOWEFF,426,225,81,14
+    EDITTEXT        IDC_EDIT_CROW_BLOWEFF,513,225,117,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Prev",IDC_BUTTON_PREV,404,253,50,14
+    PUSHBUTTON      "Next",IDC_BUTTON_NEXT,463,253,50,14
+    PUSHBUTTON      "Cancel",IDC_BUTTON_CANCEL,522,253,50,14
+    PUSHBUTTON      "OK",IDC_BUTTON_OK,581,253,50,14
+    COMBOBOX        IDC_COMBO_CROW_TRIBE,52,41,155,120,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_CROW_TYPE,52,56,155,130,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_CROW_BRIGHT,52,71,155,62,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_CROW_PETTYPE,52,86,155,116,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Use Mob Link",IDC_CHECK_CROW_MOBLINK,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,430,20,57,10
+    EDITTEXT        IDC_EDIT_CROW_MOBMID,526,17,48,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_MOBSID,577,17,48,14,ES_AUTOHSCROLL
+    LTEXT           "Delay",IDC_STATIC,530,40,19,8
+    EDITTEXT        IDC_EDIT_CROW_MOBSCALE,451,37,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CROW_MOBDELAY,550,37,75,14,ES_AUTOHSCROLL
+    LTEXT           "Act DN rate",IDC_STATIC,215,198,38,8
+    EDITTEXT        IDC_EDIT_CROW_ACTDNRATE,259,195,160,14,ES_AUTOHSCROLL
+    GROUPBOX        "Mob Alliance",IDC_STATIC_CROW_RESVALUE2,220,248,178,36
+    CONTROL         "Sacred Gate",IDC_CHECK_EMCROWACT_SG,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,231,256,55,10
+    CONTROL         "Mystic Peak",IDC_CHECK_EMCROWACT_MP,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,289,256,53,10
+    CONTROL         "Phoenix",IDC_CHECK_EMCROWACT_PHX,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,346,256,41,10
+    EDITTEXT        IDC_EDIT_CROW_QBOXFILE2,285,239,143,14,ES_AUTOHSCROLL
+END
+
+IDD_CROWATTACK_DIALOG DIALOGEX 0, 0, 720, 300
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "Attackable Dist.",IDC_STATIC,219,42,52,8
+    LTEXT           "Hit Value (High/Low)",IDC_STATIC,219,58,66,8
+    LTEXT           "Delay",IDC_STATIC,219,74,19,8
+    LTEXT           "SP Waste Value",IDC_STATIC,219,89,51,8
+    GROUPBOX        "State Trauble Effect",IDC_STATIC,220,160,194,71
+    LTEXT           "Type",IDC_STATIC,228,176,17,8
+    LTEXT           "Time",IDC_STATIC,228,193,16,8
+    LTEXT           "Percent",IDC_STATIC,316,193,26,8
+    LTEXT           "Value 1",IDC_STATIC_BLOWVAR1,228,212,24,8
+    LTEXT           "Value 2",IDC_STATIC_BLOWVAR2,316,212,24,8
+    GROUPBOX        "Attack Key",IDC_STATIC,434,36,199,130
+    LTEXT           "Ani Type",IDC_STATIC,442,91,29,8
+    LTEXT           "UNIT TIME",IDC_STATIC,442,108,35,8
+    LTEXT           "Begin/End Key",IDC_STATIC,442,124,47,8
+    LTEXT           "Motion Key",IDC_STATIC,442,142,36,8
+    EDITTEXT        IDC_EDIT_EMMAXATTACK,219,15,93,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    PUSHBUTTON      "<",IDC_BUTTON_ATT_PREV,317,15,22,14
+    PUSHBUTTON      ">",IDC_BUTTON_ATT_NEXT,342,15,22,14
+    CONTROL         "Use",IDC_CHECK_ATT_USE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,370,17,28,10
+    COMBOBOX        IDC_COMBO_ATT_RGTYPE,292,40,58,39,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ATT_RANGE,354,39,58,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_HITHIGH,292,55,58,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_HITLOW,354,55,58,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_DELAY,292,71,120,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_SP,292,87,120,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_SKILLMID,292,103,58,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_SKILLSID,354,103,58,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_ATT_BLOWTYPE,259,174,136,80,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ATT_BLOWLIFE,259,191,47,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_BLOWVAL1,259,209,47,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_BLOWPERCNT,347,191,47,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ATT_BLOWVAL2,347,209,47,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_ATT_ANI,499,72,122,69,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ATT_ANIMID,499,89,59,51,CBS_DROPDOWN | 
+                    WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ATT_ANISID,562,89,59,51,CBS_DROPDOWN | 
+                    WS_DISABLED | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ATT_ANIUNITTIME,499,104,121,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    EDITTEXT        IDC_EDIT_ATT_ANIBKEY,499,122,57,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    EDITTEXT        IDC_EDIT_ATT_ANIEKEY,563,122,57,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    LISTBOX         IDC_LIST_ATT_ANIMKEY,499,139,121,18,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_DISABLED | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "SelfBody Effect",IDC_BUTTON_SELFBODY_FILE,435,174,90,14
+    EDITTEXT        IDC_EDIT_SELFBODY_FILE,530,174,103,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "TargetBody Effect",IDC_BUTTON_TARBODY_FILE,435,195,90,
+                    14
+    EDITTEXT        IDC_EDIT_TARBODY_FILE,530,195,103,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "TargetOriented Effect",IDC_BUTTON_TARORI_FILE,435,216,
+                    90,14
+    EDITTEXT        IDC_EDIT_TARORI_FILE,530,216,103,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Prev",IDC_BUTTON_PREV,404,253,50,14
+    PUSHBUTTON      "Next",IDC_BUTTON_NEXT,463,253,50,14
+    PUSHBUTTON      "Cancel",IDC_BUTTON_CANCEL,522,253,50,14
+    PUSHBUTTON      "OK",IDC_BUTTON_OK,581,253,50,14
+    LTEXT           "Use Skill",IDC_STATIC,219,106,26,8
+    LTEXT           "Animation",IDC_STATIC,442,74,32,8
+    GROUPBOX        "",IDC_STATIC,213,7,426,231
+    GROUPBOX        "",IDC_STATIC,9,7,199,230
+    LTEXT           "Mob Pattern",IDC_STATIC,15,16,40,8
+    CONTROL         "",IDC_LIST_PATTERN,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_ALIGNLEFT | WS_BORDER | 
+                    WS_TABSTOP,16,29,184,89
+    PUSHBUTTON      "Add",IDC_BUTTON1,16,121,184,14
+    PUSHBUTTON      "Edit",IDC_BUTTON_PATTERN_EDIT,24,207,76,14
+    GROUPBOX        "Configuration",IDC_STATIC_CONFIG,16,143,185,88
+    COMBOBOX        IDC_COMBO_PATTERN_ACT,53,159,138,70,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_PATTERN_RATE,53,182,46,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PATTERN_ATT,145,182,46,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "OK",IDC_BUTTON_PATTERN_OK,115,207,76,14
+    LTEXT           "Action",IDC_STATIC,24,161,21,8
+    LTEXT           "Attack",IDC_STATIC,116,185,22,8
+    LTEXT           "Rate",IDC_STATIC,24,185,16,8
+    LTEXT           "Skill Level",IDC_STATIC,219,122,31,8
+    LTEXT           "Skill Target",IDC_STATIC,219,138,36,8
+    EDITTEXT        IDC_EDIT_ATT_SKILL_LVL,292,119,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_ATT_SKILL_TAR,292,135,120,74,CBS_DROPDOWN | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Animation File",IDC_STATIC,443,59,45,8
+    EDITTEXT        IDC_EDIT_ANIFILE,506,57,120,14,ES_AUTOHSCROLL
+END
+
+IDD_DIALOG_LOG DIALOGEX 0, 0, 319, 178
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | 
+    WS_SYSMENU
+CAPTION "Log"
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LISTBOX         IDC_LIST_CONNETS,7,7,305,147,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "OK",IDOK,7,157,305,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "TODO: <Company name>"
+            VALUE "FileDescription", "TODO: <File description>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "MobNpcEdit.exe"
+            VALUE "LegalCopyright", "TODO: (c) <Company name>.  All rights reserved."
+            VALUE "OriginalFilename", "MobNpcEdit.exe"
+            VALUE "ProductName", "TODO: <Product name>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_MOBNPCEDIT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 727
+        TOPMARGIN, 20
+        BOTTOMMARGIN, 394
+    END
+
+    IDD_CROWTREE_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 713
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 293
+    END
+
+    IDD_CROWDATA_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 713
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 293
+    END
+
+    IDD_CROWATTACK_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 713
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 293
+    END
+
+    IDD_DIALOG_LOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 312
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 171
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_CROWDATA_POPUP MENU 
+BEGIN
+    POPUP "CrowData"
+    BEGIN
+        MENUITEM "Add",                         ID_CROWDATA_ADD
+        MENUITEM "Del",                         ID_CROWDATA_DEL
+        MENUITEM SEPARATOR
+        MENUITEM "Copy",                        ID_CROWDATA_COPY
+        MENUITEM "Paste ( New )",               ID_CROWDATA_PASTE_NEW
+        MENUITEM "Paste ( Value )",             ID_CROWDATA_PASTE_VALUE
+        MENUITEM SEPARATOR
+        MENUITEM "CrowData Edit",               ID_CROWDATA_CROWDATAEDIT
+        MENUITEM "CrowAttack Edit",             ID_CROWDATA_CROWATTACKEDIT
+    END
+END
+
+IDR_MENU_MAINFRAME MENU 
+BEGIN
+    POPUP "File"
+    BEGIN
+        MENUITEM "New",                         ID_MENUFILE_NEW
+        MENUITEM SEPARATOR
+        MENUITEM "Load",                        ID_MENUFILE_LOAD
+        MENUITEM "Save",                        ID_MENUFILE_SAVE
+        MENUITEM SEPARATOR
+        MENUITEM "Exit",                        ID_FILE_EXIT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_TOOLBAR1 TOOLBAR  16, 15
+BEGIN
+    BUTTON      ID_BUTTON32782
+    SEPARATOR
+    BUTTON      ID_BUTTON32783
+    SEPARATOR
+    BUTTON      ID_BUTTON32784
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_TOOLBAR1            BITMAP                  "res\\toolbar1.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "&About MobNpcEdit..."
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\MobNpcEdit.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

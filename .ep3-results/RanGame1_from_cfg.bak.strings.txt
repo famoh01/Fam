@@ -1,0 +1,142 @@
+                                                                 c:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.ldf                                                                                                          
+ Server\MSSQL.1\MSSQL\DATA\RanGame_2.ndf0
+ droplsn
+ itemcnt
+"ItemName
+' drop table #temp' + 
+' drop table #temp2'
+(ItemC
+(ItemCustomize
+(indepserver
+*indepserver
+,ChaPutOnItems
+,PetPutOnItems
+.PK_ItemCustomize
+.PK_ItemCustomize*
+0PK_ItemCustomize
+1ChaPutOnItems0
+1ItemCustomize0
+4VehiclePutOnItems
+7PK_ItemCustomize0
+:DF_ItemCustomize_P
+<DF_ItemCustomize_AddBol
+<DF_ItemCustomize_AddBol&
+<DF_ItemCustomize_GfInfo
+<DF_ItemCustomize_GfInfo&
+<DF_ItemCustomize_GmType
+<DF_ItemCustomize_GmType&
+<Microsoft.SqlServer.Types
+>DF_ItemCustomize_AddDate
+>DF_ItemCustomize_AddDate&
+>DF_ItemCustomize_EditBol
+>DF_ItemCustomize_EditBol&
+AttendanceDF_ChaInfo_ChaCreateDateIntelPosYSavePosZtorage4UserLastInfoGuildBattle_GuKillNumInfo_GuBattleLoseStorageItemCustomize_PointPetInfo_PetNumven_PetInvenCMIDVehicleInfo_VehicleCardSIDGdcn_Tgy_Active_User_Get_UpdateIX_UserInvenPK_GuildRegionServiceBrokerQueuep_ExtremeRestorePetysallocunitsfgfr
+BDF_ItemCustomize_GmShuXing
+BDF_ItemCustomize_GmShuXing&
+CDF_ItemCustomize_Point0
+Cdroplsn0-
+Citemcnt0-R
+DF_ItemCustomize_AttackUparade
+DF_ItemCustomize_AttackUparade&
+EDF_ItemCustomize_AddBol0
+EDF_ItemCustomize_GfInfo0
+EDF_ItemCustomize_GmType0
+EItemName0-
+Files\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1S_Data.ndf0
+GDF_ItemCustomize_AddDate0
+GDF_ItemCustomize_EditBol0
+IMicrosoft.SqlServer.Types0
+INSERT INTO VehicleInfo (VehicleName, VehicleChaNum, VehicleType, VehicleCardMID, VehicleCardSID, VehiclePutOnItems)
+Insert Into PetInfo (PetName, PetChaNum, PetType, PetMID, PetSID, PetCardMID, PetCardSID, PetStyle, PetColor, PetPutOnItems)
+KDF_ItemCustomize_GmShuXing0
+Kindepserver0-b
+LDF_ItemCustomize_ChangeQuantity
+LDF_ItemCustomize_ChangeQuantity&
+LDF_ItemCustomize_DefenceUpgrade
+LDF_ItemCustomize_DefenceUpgrade&
+Microsoft SQL Server
+Microsoft.SqlServer.Typeq.SqlHierarchyId0
+Microsoft.SqlServer.Types.SqlGeography0
+Microsoft.SqlServer.Types.SqlGeographymetryHierarchyId
+Microsoft.SqlServer.Types.SqlGeometry0
+NDF_VehicleInfo_VehiclePutOnItems
+NDF_VehicleInfo_VehiclePutOnItems&
+NItemCustomize0,
+OChaPutOnItems0-
+OChaPutOnItems<-
+OPK_ItemCustomize
+OPetPutOnItems0-
+OPetPutOnItems<-
+RanGame1P_Data                                                                                                                  c:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.mdf                                                                                        
+RanGame1P_Datac:\Program Files (x86)\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1.mdf0
+RanGame1P_Datac:\Program Files\Microsoft SQL Server\MSSQL.1\MSSQL\DATA\RanGame2.mdf0
+RanGame1P_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.mdf
+RanGame1P_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.mdf0
+RanGame1P_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1P_Data.mdf0
+RanGame1P_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1P_Data.mdf0
+RanGame1S_Data                                                                                                                  c:\Program Files\Microsoft SQL Server\MSSQL10_50.M
+RanGame1S_Datac:\Program Files (x86)\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1.ndf0
+RanGame1S_Datac:\Program Files\Microsoft SQL Server\MSSQL.1\MSSQL\DATA\PhindoGame_1.ndf0
+RanGame1S_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.ndf
+RanGame1S_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.ndf0
+RanGame1S_Datac:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1S_Data.ndf0
+RanGame1_Logc:\Program Files (x86)\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1.ld
+RanGame1_Logc:\Program Files (x86)\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1.ldf
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL.1\MSSQL\DATA\PhindoGame_2.ldf0
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL.1\MSSQL\DATA\RanGame_2.ldf0
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MS
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.ldf
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.ldf0
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1_log.ldf0
+RanGame1_Logc:\Program Files\Microsoft SQL Server\MSSQL10_50.SQLEXPRESS\MSSQL\DATA\RanGame1_log.ldf0
+SDF_ItemCustomize_AttackUparade0
+SQLSERVER\MSSQL\DATA\RanGame1.ndf                                                                                                                                                                                
+TPK_ItemCustomize0,
+UDF_ItemCustomize_ChangeQuantity0
+UDF_ItemCustomize_DefenceUpgraee0
+Update PetInfo Set PetDeleted=0, PetFull=1000, PetPutOnItems=''
+WDF_VehicleInfo_VehiclePutOnItems0
+WVehiclePutOnItems
+WVehiclePutOnItems0-
+WVehiclePutOnItems<-
+XMicrosoft.SqlServer.Types.SqlGeometry
+ZMicrosoft.SqlServer.Types.SqlGeography
+\Microsoft.SqlServer.Types
+^Microsoft.SqlServer.Types.SqlHierarchyId
+_VehiclePutOnItems0,
+`DF_ItemCustomize_Point0,
+aMicrosoft.SqlServer.Types.SqlGe
+aMicrosoft.SqlServer.Types.SqlGemmetry0
+bDF_ItemCustomize_AddBol0,
+bDF_ItemCustomize_AddBol<,
+bDF_ItemCustomize_GfInfo0,
+bDF_ItemCustomize_GmType0,
+cMicrosoft.SqlServer.Types.SqlGeography0
+dDF_ItemCustomize_AddDate0,
+dDF_ItemCustomize_EditBol0,
+dDF_PetInfo_PetPutOnItems0,
+dDF_PetInfo_PetPutOnItems<,
+db_accessadmindatareaderdladminenydatawriterownerINFORMATION_SCHEMAMicrosoft.SqlServer.TypesPRIMARYsys
+drop table #temp 
+drop table #temp2
+droplsn
+fMicrosoft.SqlServer.Types.SqlGeometry0
+gMicrosoft.SqlServer.Types.SqlHierarchyId
+hDF_ItemCustomize_GmShuXing0,
+hMicrosoft.SqlServer.Types.SqlGeography
+http://schemas.microsoft.com/sqlserver/2004/sqltypes0
+indatareaderdladminenydatawriterownerINFORMATION_SCHEMAMicrosoft.SqlServer.TypesPRIMARYsys
+lMicrosoft.SqlServer.Types.SqlHierarchyId0
+microsoft.sqlserver.types, version=10.0.0.0, culture=neutral, publickeytoken=89845dcd8080cc91, processorarchitecture=msil0
+microsoft.sqlserver.types.dll
+microsoft.sqlserver.types.dll0
+nfo_PetPutOnItems
+nfo_PetPutOnItems&
+pDF_ItemCustomize_AttackUparade0,
+rDF_ItemCus
+rDF_ItemCustomize_DefenceUpgrade0,
+tDF_VehicleInfo_VehiclePutOnItems<,
+tInfo_PetPutOnItems<,
+tOnItems<-
+tPutOnItems0,
+ver\MSSQL10_50.MSSQLSERVER\MSSQL\DATA\RanGame1.mdf0
