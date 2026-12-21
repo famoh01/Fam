@@ -1,0 +1,24 @@
++ unrar x -o+ /tmp/ep3-cache/EP3.rar /tmp/ep3-work/outer/
+rc= 0
+ran_dir = /tmp/ep3-work/outer/Ran contents: ['CFG DATABASE GLOGICSERVER.rar', 'patch.rar', 'GMC EP11 ใช้ตัวนี้.rar', 'ล้างข้อมูล sql.txt', 'ซอสโคด.zip', 'Ran Online.zip', 'Database ล่าสุด sql2008r2.rar', 'เครื่องมือ.rar']
++ unrar l /tmp/ep3-work/outer/Ran/CFG DATABASE GLOGICSERVER.rar
+rc= 0
++ unrar x -o+ /tmp/ep3-work/outer/Ran/CFG DATABASE GLOGICSERVER.rar /tmp/ep3-work/rar0/
+rc= 0
++ unrar l /tmp/ep3-work/outer/Ran/Database ล่าสุด sql2008r2.rar
+rc= 0
++ unrar x -o+ /tmp/ep3-work/outer/Ran/Database ล่าสุด sql2008r2.rar /tmp/ep3-work/rar1/
+rc= 0
++ unrar l /tmp/ep3-work/outer/Ran/GMC EP11 ใช้ตัวนี้.rar
+rc= 0
++ unrar x -o+ /tmp/ep3-work/outer/Ran/GMC EP11 ใช้ตัวนี้.rar /tmp/ep3-work/rar2/
+rc= 0
++ unrar l /tmp/ep3-work/outer/Ran/patch.rar
+rc= 0
++ unrar x -o+ /tmp/ep3-work/outer/Ran/patch.rar /tmp/ep3-work/rar3/
+rc= 0
++ unrar l /tmp/ep3-work/outer/Ran/เครื่องมือ.rar
+rc= 0
++ unrar x -o+ /tmp/ep3-work/outer/Ran/เครื่องมือ.rar /tmp/ep3-work/rar4/
+rc= 0
+DONE JOB2

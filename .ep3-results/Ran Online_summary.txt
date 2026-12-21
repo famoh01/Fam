@@ -1,0 +1,107 @@
+Entries: 21774
+Total uncompressed: 4,812,308,292
+
+Top folders:
+  1,497,019,657      232 files  data/map
+    844,831,163     5907 files  textures/map
+    478,332,833     4159 files  data/animation
+    374,332,573     1847 files  data/skin
+    324,061,398     2102 files  textures/Costum
+    293,876,124     1793 files  textures/char
+    215,478,130      472 files  textures/gui
+    117,242,974     1020 files  textures/effect
+    115,502,122      623 files  textures/mob
+     87,071,518      489 files  textures/item
+     86,401,848      670 files  sounds/sfx
+     76,173,454       43 files  sounds/bgm
+     63,449,008       99 files  textures/shadow
+     42,073,421      145 files  textures/bike
+     41,841,800      726 files  data/piece
+     22,400,317        6 files  data/glogic
+     21,804,374       33 files  textures/log_in
+     19,365,976      155 files  textures/pet
+     13,198,626      540 files  data/object
+     12,653,644      133 files  textures/npc
+     12,611,371      397 files  data/skeleton
+     10,129,156       22 files  HackShield
+      7,517,041        1 files  data/skinobject
+      7,076,469       29 files  textures/lobi
+      6,559,649       30 files  textures/club
+      5,215,232        1 files  MiniA.exe
+      4,405,583       22 files  HackShield/asc
+      2,585,401        3 files  data/effect
+      2,297,552        1 files  d3dx9_26.dll
+      1,953,018       12 files  data/gui
+      1,060,864        1 files  mfc71.dll
+        813,568        1 files  dbghelp.dll
+        684,544        1 files  HackWilldie.dll
+        499,712        1 files  msvcp71.dll
+        352,256        1 files  ijl15.dll
+        348,160        1 files  msvcr71.dll
+        283,045        1 files  data/glogicserver
+        230,400        1 files  BugTrap.dll
+        190,656        1 files  tbb.dll
+        175,367        7 files  data/editor
+        135,691        5 files  data/help
+         69,632        1 files  โปรปั้มเลือด.exe
+          1,124        1 files  param.ini
+            756        1 files  option.ini
+            588        1 files  cfilelist.bin
+            432        1 files  config.ini
+             35        1 files  เข้าเกมสำรอง.bat
+             22        1 files  clientversion.ini
+              8        1 files  cver.bin
+              0        1 files  cache
+              0       14 files  data
+              0        3 files  sounds
+              0       15 files  textures
+
+Extensions:
+.dds: 12471
+.bin: 4151
+.x: 2781
+.wav: 669
+.pis: 440
+.pie: 286
+.png: 192
+.tga: 138
+.wld: 114
+.wld0: 95
+.psd: 70
+.jpg: 55
+(none): 52
+.ogg: 43
+.mtf: 42
+.dll: 35
+.bmp: 34
+.lev: 21
+.xml: 12
+.rcc: 10
+.ini: 6
+.scd: 6
+.db: 5
+.exe: 4
+.cur: 4
+.egp: 3
+.gif: 3
+.log: 2
+.dat: 2
+.abf: 2
+.abl: 2
+.lst: 2
+.bsf: 2
+.ehs: 2
+.enm: 2
+.nor: 2
+.dds1: 2
+.tmp: 2
+.mhe: 1
+.msd: 1
+.txt: 1
+.aps: 1
+.ani: 1
+.htm: 1
+.wld1: 1
+.sg: 1
+.dds_pink_ref_gren: 1
+.bat: 1

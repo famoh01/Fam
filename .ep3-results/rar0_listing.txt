@@ -1,0 +1,30 @@
+
+UNRAR 7.20 freeware      Copyright (c) 1993-2026 Alexander Roshal
+
+Archive: /tmp/ep3-work/outer/Ran/CFG DATABASE GLOGICSERVER.rar
+Details: RAR 5
+
+ Attributes       Size     Date    Time   Name
+----------- ----------  ---------- -----  ----
+    ..A....       1119  2015-11-21 22:36  CFG DATABASE GLOGICSERVER/add_sw_Region_sp.sql
+    ..A....       1281  2018-02-12 11:25  CFG DATABASE GLOGICSERVER/cfg/[1]SvrSession.ini
+    ..A....       2200  2018-02-12 11:25  CFG DATABASE GLOGICSERVER/cfg/[2]SvrField.ini
+    ..A....       2355  2018-02-12 11:25  CFG DATABASE GLOGICSERVER/cfg/[3]SvrAgent.ini
+    ..A....        815  2019-09-07 17:48  CFG DATABASE GLOGICSERVER/cfg/[4]SvrLogin.ini
+    ..A....    7041536  2018-03-06 09:05  CFG DATABASE GLOGICSERVER/Database/RanGame1.bak
+    ..A....   28404224  2018-03-06 09:05  CFG DATABASE GLOGICSERVER/Database/RanLog.bak
+    ..A....    2380288  2018-03-06 09:05  CFG DATABASE GLOGICSERVER/Database/RanShop.bak
+    ..A....    8769024  2020-12-17 15:54  CFG DATABASE GLOGICSERVER/Database/RanUser.bak
+    ..A....       1733  2019-09-07 13:14  CFG DATABASE GLOGICSERVER/DB Sql RanUser.txt
+ -rw-r--r--     283045  2026-12-20 21:14  CFG DATABASE GLOGICSERVER/glogicserver/glogicserver.rcc
+    ..A....        811  2019-09-08 07:49  CFG DATABASE GLOGICSERVER/RanLog.txt
+    ..A....        132  2019-09-08 07:45  CFG DATABASE GLOGICSERVER/RanUser.txt
+    ..A....        590  2015-11-21 23:44  CFG DATABASE GLOGICSERVER/SwRegionScript.sql
+    ..A....       1639  2020-01-29 15:29  CFG DATABASE GLOGICSERVER/รันใส่RanUser.txt
+    ...D...          0  2020-09-23 09:35  CFG DATABASE GLOGICSERVER/cfg
+    ...D...          0  2020-09-24 16:14  CFG DATABASE GLOGICSERVER/Database
+    ...D...          0  2020-09-23 09:47  CFG DATABASE GLOGICSERVER/glogicserver
+    ...D...          0  2020-09-24 16:14  CFG DATABASE GLOGICSERVER
+----------- ----------  ---------- -----  ----
+              46890792                    19
+

@@ -1,0 +1,15 @@
+
+UNRAR 7.20 freeware      Copyright (c) 1993-2026 Alexander Roshal
+
+Archive: /tmp/ep3-work/outer/Ran/patch.rar
+Details: RAR 5
+
+ Attributes       Size     Date    Time   Name
+----------- ----------  ---------- -----  ----
+    ..A....        138  2018-02-04 13:52  patch/clientversion.txt
+    ..A....          0  2017-01-25 12:43  patch/dummy.exe
+    ..A....     190181  2018-01-26 16:26  patch/patch.exe
+    ...D...          0  2018-02-11 19:51  patch
+----------- ----------  ---------- -----  ----
+                190319                    4
+

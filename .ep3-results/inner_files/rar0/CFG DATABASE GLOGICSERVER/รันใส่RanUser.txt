@@ -1,0 +1,78 @@
+USE [RanUser]
+GO
+
+/****** Object:  StoredProcedure [dbo].[user_register]    Script Date: 01/09/2019 01:04:17 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+
+CREATE PROCEDURE [dbo].[user_register] 
+	@szUserID varchar (33),
+	@szUserPass varchar (33),
+	@szUserPass2 varchar (33),
+	@szUserEmail varchar (25),
+    @nReturn  int OUTPUT
+
+AS
+    SET NOCOUNT ON
+
+    DECLARE 
+        -- Declare variables used in error checking.
+		@vEmail varchar(33),
+		@vUserID varchar(33),
+        @error_var int, 
+        @rowcount_var int,
+		@nUsernum int
+
+	SET NOCOUNT OFF
+	SELECT @vUserID = UserName  FROM UserInfo Where UserName = @szUserID
+	SELECT @rowcount_var = @@ROWCOUNT
+
+	IF  @rowcount_var >= 1
+	BEGIN
+		SET @nReturn = 0
+		RETURN @nReturn
+	END
+
+	SELECT @vEmail = UserEmail FROM UserInfo Where UserEmail = @szUserEmail
+	SELECT @rowcount_var = @@ROWCOUNT
+
+	IF @rowcount_var >= 1
+	BEGIN
+		SET @nReturn = 0
+		RETURN @nReturn
+	END
+	SET NOCOUNT ON
+	INSERT INTO UserInfo ( UserName , UserID , UserPass , UserPass2 ,UserEmail , UserPoint , UserPoint2 ) VALUES
+	( @szUserID,@szUserID,@szUserPass,@szUserPass2,@szUserEmail,0,0 )
+	
+	SELECT @error_var = @@ERROR, @rowcount_var = @@ROWCOUNT
+
+	IF @error_var >= 1 AND @rowcount_var >= 1
+	BEGIN
+		SET @nReturn = 1
+		RETURN @nReturn
+	END
+	
+	SELECT @nUserNum = UserInfo.UserNum
+	FROM UserInfo 
+	WHERE UserID = @szUserID AND UserPass = @szUserPass
+
+	-- ID / PWD ??...
+	IF @nUserNum = 0
+	BEGIN
+		-- ID / PWD ??? ?? ???????
+		SET @nReturn = 0
+	END
+	ELSE
+	BEGIN
+		SET @nReturn = @nUserNum
+	END
+	SET NOCOUNT OFF
+
+	RETURN @nReturn
+
+GO

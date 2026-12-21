@@ -1,0 +1,2518 @@
+// Note : 키(ID)와 내용은 반드시 탭으로 구분되어야 합니다.
+//
+SN_000_000	Heavy Punch
+SD_000_000	
+SN_000_001	Tokkan Punch
+SD_000_001	
+SN_000_002	Mirage Punch
+SD_000_002	
+SN_000_003	Powerful Reflecting Barrier
+SD_000_003	This skill can be used while moving.
+SN_000_004	Kick Punch Combo
+SD_000_004	
+SN_000_005	Critical Punch
+SD_000_005	
+SN_000_006	Shintendouchi
+SD_000_006	
+SN_000_007	Deadly Seven
+SD_000_007	
+SN_000_008	Force Punch
+SD_000_008	
+SN_000_009	Dance of the Warrior
+SD_000_009	
+SN_000_010	Dragon Uppercut
+SD_000_010	
+SN_000_011	Multiple Groundbreaker
+SD_000_011	
+SN_000_012	Furious Eagle Claw
+SD_000_012	
+SN_000_013	Down Strike
+SD_000_013	
+SN_000_014	Dimension Crash
+SD_000_014	
+SN_000_015	Cannon Bash
+SD_000_015	
+SN_000_016	Dragon Claw
+SD_000_016	
+SN_000_017	Sturdy Fist of Frost
+SD_000_017	
+SN_000_018	Thousand Punches
+SD_000_018	
+SN_000_019	Shadow Punch
+SD_000_019	
+SN_001_000	Side Kick
+SD_001_000	
+SN_001_001	Chain Kick
+SD_001_001	
+SN_001_002	Sonic Slash
+SD_001_002	
+SN_001_003	Delayed Shield
+SD_001_003	
+SN_001_004	Agility Boost
+SD_001_004	
+SN_001_005	Elevated Kick
+SD_001_005	
+SN_001_006	Tornado Kick
+SD_001_006	
+SN_001_007	Makaze Kick
+SD_001_007	
+SN_001_008	Heel Crush
+SD_001_008	
+SN_001_009	Upper Jab
+SD_001_009	
+SN_001_010	Rays Cyclone
+SD_001_010	
+SN_001_011	Cartwheel Tornado
+SD_001_011	
+SN_001_012	Lightning Spin Kick
+SD_001_012	
+SN_001_013	Converged Kick
+SD_001_013	
+SN_001_014	Clone Kick
+SD_001_014	
+SN_001_015	Shadow Dash
+SD_001_015	
+SN_001_016	Gyrogale
+SD_001_016	
+SN_001_017	Phantom of Asura
+SD_001_017	
+SN_001_018	Supersonic Kick
+SD_001_018	
+SN_001_019	Twister Kick
+SD_001_019	
+SN_002_000	Metal Head
+SD_002_000	
+SN_002_001	Elbow Crush
+SD_002_001	
+SN_002_002	Furious Groundbreaker
+SD_002_002	
+SN_002_003	Reflecting Transcendence
+SD_002_003	can't be use  while moving
+SN_002_004	Perforate Blast
+SD_002_004	
+SN_002_005	Chi Finger Blast
+SD_002_005	
+SN_002_006	Engulf
+SD_002_006	
+SN_002_007	Dynamite Punch 
+SD_002_007	
+SN_002_008	Force Roar
+SD_002_008	
+SN_002_009	Force Push 
+SD_002_009	
+SN_002_010	Ivory Wave
+SD_002_010	
+SN_002_011	Soul Destroyer
+SD_002_011	
+SN_002_012	Demon's Palm
+SD_002_012	
+SN_002_013	Ultimate 
+SD_002_013	
+SN_002_014	Cyclone Energy
+SD_002_014	
+SN_002_015	Deadly Energy Blast
+SD_002_015	
+SN_002_016	Thrust Wave
+SD_002_016	
+SN_002_017	King Woo's Wrath 
+SD_002_017	
+SN_002_018	Blast of Avatars
+SD_002_018	
+SN_002_019	Fire Blowing
+SD_002_019	
+SN_003_000	Taekwondo
+SD_003_000	
+SN_003_001	Blunt Vortex
+SD_003_001	
+SN_003_002	Titan Will I
+SD_003_002	
+SN_003_003	Raging Dragon Riser
+SD_003_003	
+SN_003_004	Pearl of Regeneration
+SD_003_004	
+SN_003_005	Tiger's Fang I
+SD_003_005	
+SN_003_006	Polished Martial Arts
+SD_003_006	
+SN_003_007	Polished Muay Thai Martial Arts
+SD_003_007	
+SN_003_008	Titan Will II
+SD_003_008	
+SN_003_009	Wayne's Awakening 
+SD_003_009	Reduces one's attack but increases accuracy, attack speed and absorbs damage effect
+SN_003_010	Titan Will III
+SD_003_010	
+SN_003_011	Light speed
+SD_003_011	can't be use while moving
+SN_003_012	Swift Pursue
+SD_003_012	
+SN_003_013	Deprive of Sight
+SD_003_013	
+SN_003_014	Invicible Stance
+SD_003_014	
+SN_003_015	Titan Will IV
+SD_003_015	
+SN_003_016	Titan Will V
+SD_003_016	
+========================================================
+SN_004_000	Sword Stab
+SD_004_000	
+SN_004_001	Multi Slash
+SD_004_001	
+SN_004_002	Corkscrew Blade
+SD_004_002	
+SN_004_003	Guard Mastery
+SD_004_003	
+SN_004_004	Curse of Sword
+SD_004_004	Cast link skills to opponent that has taken the skill effect.
+SN_004_005	Blue Wave
+SD_004_005	
+SN_004_006	Sunken Strike
+SD_004_006	
+SN_004_007	Explosive Slash
+SD_004_007	
+SN_004_008	Fire Boomerang
+SD_004_008	
+SN_004_009	Energy Burst
+SD_004_009	
+SN_004_010	Mega Stab
+SD_004_010	
+SN_004_011	Guardian Blade
+SD_004_011	
+SN_004_012	Furious Slash
+SD_004_012	
+SN_004_013	Aero Boomerang
+SD_004_013	
+SN_004_014	Shadow Swordsman
+SD_004_014	
+SN_004_015	Chain Tie
+SD_004_015	
+SN_004_016	Weightless Stab
+SD_004_016	
+SN_004_017	Gust of Sword
+SD_004_017	
+SN_004_018	Electric Sparkler
+SD_004_018	
+SN_004_019	Veno's Wrath
+SD_004_019	
+SN_005_000	Power Slash
+SD_005_000	
+SN_005_001	Double Blade
+SD_005_001	
+SN_005_002	Thrashing Strike
+SD_005_002	
+SN_005_003	Bloodlust
+SD_005_003	
+SN_005_004	Critical Wound
+SD_005_004	Cast link skills to opponent that has taken the skill effect.
+SN_005_005	Shock Geyser
+SD_005_005	
+SN_005_006	Revolving Slash
+SD_005_006	
+SN_005_007	Art of Blade
+SD_005_007	
+SN_005_008	Dual Crescent
+SD_005_008	
+SN_005_009	Swift Slash
+SD_005_009	
+SN_005_010	Overdrive
+SD_005_010	
+SN_005_011	Soul Reaver
+SD_005_011	
+SN_005_012	Bone Smasher
+SD_005_012	
+SN_005_013	Triple Slash
+SD_005_013	
+SN_005_014	Giant Blade
+SD_005_014	
+SN_005_015	Whirlwind Strike
+SD_005_015	
+SN_005_016	Twilight
+SD_005_016	
+SN_005_017	Cyclone Slash
+SD_005_017	
+SN_005_018	Ascension
+SD_005_018	
+SN_005_019	Devastate
+SD_005_019	
+SN_006_000	Sharp Attack
+SD_006_000	
+SN_006_001	Acute Slash
+SD_006_001	
+SN_006_002	Light Slash
+SD_006_002	
+SN_006_003	Amplify
+SD_006_003	
+SN_006_004	Staggering Sting
+SD_006_004	Cast link skills to opponent that has taken the skill effect.
+SN_006_005	Infinite Rage
+SD_006_005	
+SN_006_006	Indignation
+SD_006_006	
+SN_006_007	Thunderstroke
+SD_006_007	
+SN_006_008	Blaze Sword
+SD_006_008	
+SN_006_009	Fire Rings
+SD_006_009	
+SN_006_010	Sickle Haze
+SD_006_010	
+SN_006_011	Blazes Soar
+SD_006_011	
+SN_006_012	Maelstrom
+SD_006_012	
+SN_006_013	Chain Sickles
+SD_006_013	
+SN_006_014	Terrene Detonation
+SD_006_014	
+SN_006_015	Crimson Lightning
+SD_006_015	
+SN_006_016	Glint
+SD_006_016	
+SN_006_017	Dark Incarnation
+SD_006_017	
+SN_006_018	Glacier Tornado
+SD_006_018	
+SN_006_019	Electrocute
+SD_006_019	
+SN_007_000	Sword Mastery
+SD_007_000	
+SN_007_001	Charge Stance
+SD_007_001	
+SN_007_002	Crush
+SD_007_002	
+SN_007_003	Titan Will
+SD_007_003	
+SN_007_004	Wind Swipe
+SD_007_004	
+SN_007_005	CP Shockwave
+SD_007_005	
+SN_007_006	Pain Absorption
+SD_007_006	
+SN_007_007	Energy Absorption
+SD_007_007	
+SN_007_008	Titan Force
+SD_007_008	
+SN_007_009	Toal's Eyes
+SD_007_009	
+SN_007_010	Titan's Mettle
+SD_007_010	
+SN_007_011	Provoke
+SD_007_011	
+SN_007_012	Guardian Stance
+SD_007_012	
+SN_007_013	Defence Stance
+SD_007_013	
+SN_007_014	Titan's Arcanum
+SD_007_014	
+SN_007_015	Titan's Wisdom
+SD_007_015	
+==========================================================
+SN_008_000	Arrow Assault
+SD_008_000	Rapid attack of arrows.
+SN_008_001	Kawasu
+SD_008_001	Increases the evasion rate of the user when equipped with a bow.
+SN_008_002	Arrow Storm
+SD_008_002	Shoots arrows in the sky creating a rain of arrows against multiple targets.
+SN_008_003	Evasive Chant
+SD_008_003	Increases the evasion rate of party members.
+SN_008_004	Arrow of Armaggedon
+SD_008_004	Channels the archers' combined energy wave into the arrows to create a massive amount of damage against your enemies.
+SN_008_005	Tripple Shot
+SD_008_005	Delivers a rapid triple-arrow attack against the enemy.
+SN_008_006	Star Fall
+SD_008_006	Attacks multiple targets with a rain of asteroids.
+SN_008_007	Slow
+SD_008_007	Delivers an attack that slow down and reduce the movement and accuracy of your enemies.
+SN_008_008	Cripple Shot
+SD_008_008	Attacks by hitting the weak spot of the enemy causing them to slow down in movement.
+SN_008_009	Dance of Death
+SD_008_009	Shoots multiple arrows in all directions while performing a dance.
+SN_008_010	Guardian Shot
+SD_008_010	Use bloody arrow to attack the target with fast shot speed by aiming to the sky.
+SN_008_011	Illusion Charge
+SD_008_011	Rapidly attack 4 times with creating several illusion around the enemy.
+SN_008_012	Illusion Chain
+SD_008_012	Shot the 10 arrows toward the target (But only one arrow is real).
+SN_008_013	Indiscriminate Arrow
+SD_008_013	Jump up in the air and fire indiscriminately to enemies in the range
+SN_008_014	Furious Arrow
+SD_008_014	Attack with the powers of fury spirits near by
+SN_008_015	Wild Shot
+SD_008_015	Fires numerous arrows three times to attack
+SN_008_016	Crescent Arrow
+SD_008_016	Fires crescent shape arrow to attack
+SN_008_017	Heartbreaker
+SD_008_017	Thrust the hearts of target and the near by enemies.
+SN_008_018	Soaring Stake
+SD_008_018	Shoots arrow in the ground to create soaring arrow and attack surrounding enemies
+SN_008_019	Dozen Arrow
+SD_008_019	Shot a dozens arrow on the sitting position to attack
+SN_008_020	Lightning Arrow
+SD_008_020	Shot 5 energy arrow continuusly on the sitting position
+SN_009_000	Force Shot
+SD_009_000	Creates and shoots an energy wave-charged arrow to the enemy.
+SN_009_001	Bow Strike
+SD_009_001	Smashes the enemy using the bow.
+SN_009_002	Powerful Hit
+SD_009_002	
+SN_009_003	Amazon's Fury
+SD_009_003	Delivers a two-hit combo by smashing the bow and performing a roundhouse kick against the enemy.
+SN_009_004	Enhanced Force Shot
+SD_009_004	The enhanced version of a Force Shot which delivers greater damage against the enemy.
+SN_009_005	Hunter's Snare
+SD_009_005	Disables the enemy's movement by shooting an energy wave- charged arrow.
+SN_009_006	Arrow Bombardment
+SD_009_006	Releases an energy wave-charged arrow to damage a target and the enemies surrounding it.
+SN_009_007	Tiger's Rage
+SD_009_007	Harnesses the power of tigers to shoot a powerful energy-charged arrow.
+SN_009_008	Bow Mastery
+SD_009_008	Increases the amount of damages inflicted when using bows.
+SN_009_009	Wrath of the Phoenix
+SD_009_009	Shoots an energy wave-charged arrow that inflicts massive damage through the power of the Phoenix.
+SN_009_010	Anger Shot
+SD_009_010	Anger shot with thunder that stuns the target temporarily.
+SN_009_011	Tri-Force
+SD_009_011	Attack with three arrows into one spot. It causes the great damage and lowers regeneration
+SN_009_012	Bow Slash
+SD_009_012	Attack enemies in target area by a wave created by the swing of the bow.
+SN_009_013	Blue Dragon Riser
+SD_009_013	Attacks enemy along with Blue Dragon.
+SN_009_014	Blue Dragon Strike
+SD_009_014	Fire with force of Blue Dragon
+SN_009_015	Celestial Arrow
+SD_009_015	Leap with the power of dragon to attack surrounding targets on the ground
+SN_009_016	Pincushion
+SD_009_016	Fires arrow upward underneath the enemy to attack
+SN_009_017	Giant Bow
+SD_009_017	Shape a huge arrow and fire to attack.
+SN_009_018	Gust of Ghosts
+SD_009_018	Attack enemy with a Tornado created by 100 Ghosts
+SN_009_019	Cobra Triplet
+SD_009_019	Concentrate energy to the bow and create 3 red cobras to shoot enemy in the front
+SN_009_020	Enhanced Cyclone Arrow
+SD_009_020	Shot arrow to create tornado and strike enemy
+SN_009_021	Blazing Gear
+SD_009_021	Jump to summon 4 flame soul and shot fire arrow to enemy
+SN_009_022	Shockwave
+SD_009_022	
+SN_010_000	Severe Hit
+SD_010_000	Attack enemy's heart using some energies
+SN_010_001	Sacrifice
+SD_010_001	Infuses the User's blood to the arrows to amplify the damage inflicted to enemies.
+SN_010_002	Eagle's Sight
+SD_010_002	Increase the range of attack of arrows. (There is a high possibility that the arrow can be miss from the target)
+SN_010_003	Vampiric Arrow
+SD_010_003	Shoots an arrow that absorbs the HP of the target.
+SN_010_004	Trial of Blast
+SD_010_004	Attack enemy with the energy storm
+SN_010_005	Soul Arrow
+SD_010_005	Attacks the enemy by shooting a soul energy-charged arrow.
+SN_010_006	Gaia's Blessing
+SD_010_006	Use the Earth's powers to amplify the damage done against enemies.
+SN_010_008	Light Fury
+SD_010_008	
+SN_010_009	Detector
+SD_010_009	Find enemy who hides temporarily
+SN_010_010	Burst Fire
+SD_010_010	Attacks mulitple enemy targets surrounding the archer with 90 degree arrow attacks.
+SN_010_011	Force of Gaia
+SD_010_011	Releases an energy blast to the ground creating a maelstrom of sand and rocks to damage the enemies.
+SN_010_012	Force of Illusion
+SD_010_012	Distorts the balance of time and space causing the surrounding targets to twist and be inflicted by an area damage.
+SN_010_013	Light Pierce
+SD_010_013	Shoots an arrow that launches at light speed.
+SN_010_014	Heavens Judgement
+SD_010_014	Releases a destructive wave of energy causing all enemies surrounding the player to receive double damage.
+SN_010_015	Dimension Illusion
+SD_010_015	Shoots the target using chi arrow that can temporarily stun enemies.
+SN_010_016	Squall
+SD_010_016	Focus energy to the front of the bow, rotate one's body and attack enemy around
+SN_010_017	Vital Arrow
+SD_010_017	Input energy into bow and shoot enemies with bundle of energy arrows
+SN_010_018	Tenacity Arrow
+SD_010_018	Consecutive attack with mind power
+SN_010_019	Dashing Arrow
+SD_010_019	Fires numerous energy arrows to attack
+SN_010_020	Sphere of Arrow
+SD_010_020	Fires an energy sphere that fires energy arrows in 360 degrees to attack
+SN_010_021	Rainbow Septet
+SD_010_021	Shoots arrow in the sky and condense the energy to create explosion and attack enemy with various arrows
+SN_010_022	Destructive Arrow
+SD_010_022	Jump and shot powerful arrow to split the ground
+SN_010_023	Oktagon Arrow
+SD_010_023	Jump and create bagua energy to shot 8 energy arrow to attack
+SN_011_000	Learning Ability Reinforcement
+SD_011_000	Focus one's energy and increase acquired EXP & CP Recovery rate
+SN_011_001	Focus
+SD_011_001	Increases the accuracy of one's character.
+SN_011_002	Spontaneity
+SD_011_002	
+SN_011_003	Range Mastery
+SD_011_003	Increases the amount of damage inflicted by bows and arrows.
+SN_011_004	Lightspeed
+SD_011_004	Increases the speed of movement but decreases accuracy and evasion.
+SN_011_005	Killing hit
+SD_011_005	
+SN_011_006	Instant Evasion
+SD_011_006	Attack is increased while evasion & moving speed is decreased for a certain time
+SN_011_007	Titan Will
+SD_011_007	Increases ones Max HP 
+SN_011_008	Titan Force
+SD_011_008	Increases ones Max HP 
+SN_011_009	Spirit Ball Strike
+SD_011_009	Embeds a fire property to the arrow's tip.
+SN_011_010	Soul Gasher
+SD_011_010	Shoots an arrow that pierces throught the target's spirit causing a decrease in the regeneration of its HP, MP, and SP.
+SN_011_011	Veina's Pace
+SD_011_011	Inherits the power of Venia the Methlan to increase Defense and Evasion temporarily.
+SN_011_012	Titan's Vigor
+SD_011_012	Increases HP
+SN_011_013	Self Medication
+SD_011_013	Increase character's recovery ability
+SN_011_014	Destruction I
+SD_011_014	Shoot arrow to enemy's foot and create powerful explosion to attack
+SN_011_015	Destruction II
+SD_011_015	Shoot arrow to enemy's foot and create powerful explosion to attack
+SN_011_016	Destruction III
+SD_011_016	Shoot arrow to enemy's foot and create powerful explosion to attack
+SN_011_017	Destruction IV
+SD_011_017	Shoot arrow to enemy's foot and create powerful explosion to attack
+SN_011_018	Destruction V
+SD_011_018	Shoot arrow to enemy's foot and create powerful explosion to attack
+SN_011_019	Titan's Mettle
+SD_011_019	Increases ones Max HP
+SN_011_020	Titan's Arcanum
+SD_011_020	Increases ones Max HP
+==========================================================
+SN_012_000	Chain Jab
+SD_012_000	
+SN_012_001	Radial Strike
+SD_012_001	
+SN_012_002	Cyclone Strike
+SD_012_002	
+SN_012_003	Battle Chant
+SD_012_003	
+SN_012_004	Dazzling Strike
+SD_012_004	
+SN_012_005	Battle Spirit
+SD_012_005	
+SN_012_006	Shadowless Kick
+SD_012_006	
+SN_012_007	Impale
+SD_012_007	
+SN_012_008	Echo Pulse
+SD_012_008	
+SN_012_009	Soaring Crane
+SD_012_009	
+SN_012_010	Spear Dance
+SD_012_010	
+SN_012_011	Gushing Wind
+SD_012_011	
+SN_012_012	Fatal Thrust
+SD_012_012	
+SN_012_013	Radial Blow
+SD_012_013	
+SN_012_014	Spiral Spear
+SD_012_014	
+SN_012_015	Penetrate
+SD_012_015	
+SN_012_016	Shadow of Death
+SD_012_016	
+SN_012_017	Dragon Wave
+SD_012_017	
+SN_012_018	Heavenly Spear
+SD_012_018	
+SN_012_019	Warrior's Might
+SD_012_019	
+SN_012_020	Soul Wave
+SD_012_020	
+SN_013_000	Firebird
+SD_013_000	
+SN_013_001	Blue Needle
+SD_013_001	
+SN_013_002	Lava Quake
+SD_013_002	
+SN_013_003	Spell of Blood
+SD_013_003	
+SN_013_004	Howling Gale
+SD_013_004	
+SN_013_005	Spell of Will
+SD_013_005	
+SN_013_006	Fatal Freeze
+SD_013_006	
+SN_013_007	Lemures
+SD_013_007	
+SN_013_008	Enmity
+SD_013_008	
+SN_013_009	Vexation
+SD_013_009	
+SN_013_010	Fire Pillar
+SD_013_010	
+SN_013_011	Energy Globe
+SD_013_011	
+SN_013_012	Vengeance
+SD_013_012	
+SN_013_013	Geb's Anger
+SD_013_013	
+SN_013_014	Wild Storm
+SD_013_014	
+SN_013_015	Electric Field
+SD_013_015	
+SN_013_016	Ice Pellet
+SD_013_016	
+SN_013_017	Whirlwind
+SD_013_017	
+SN_013_018	Thunder Web
+SD_013_018	
+SN_013_019	Furious Lightening
+SD_013_019	
+SN_013_020	Infernal Twister
+SD_013_020	
+SN_014_000	Vampiric Attack
+SD_014_000	
+SN_014_001	Sacrificial Ritual
+SD_014_001	
+SN_014_002	Discourage
+SD_014_002	
+SN_014_003	Fortify
+SD_014_003	
+SN_014_004	Devitalize
+SD_014_004	
+SN_014_005	Heaven's Treatment
+SD_014_005	This skill is normal effect, so buff clear effect doesn't apply.
+SN_014_006	Heaven's Rain
+SD_014_006	
+SN_014_007	Magma Explosion
+SD_014_007	
+SN_014_008	Berserk Aura
+SD_014_008	
+SN_014_009	Resurrection
+SD_014_009	
+SN_014_010	Paralyzed
+SD_014_010	
+SN_014_011	Guardian of Spear
+SD_014_011	This skill is normal effect, so buff clear effect doesn't apply.
+SN_014_012	Will o' Wisp
+SD_014_012	
+SN_014_013	Purify
+SD_014_013	
+SN_014_014	Umpire of Heaven
+SD_014_014	
+SN_014_015	Death Sentence
+SD_014_015	
+SN_014_016	Rigid Defender
+SD_014_016	
+SN_014_017	Swift
+SD_014_017	
+SN_014_018	Ultimate Bubble
+SD_014_018	
+SN_014_019	Electric Dragon
+SD_014_019	
+SN_014_020	Nine Bagua
+SD_014_020	
+SN_015_000	Vibra Blast
+SD_015_000	
+SN_015_001	Physical Strength
+SD_015_001	
+SN_015_002	Inner Vitality I
+SD_015_002	
+SN_015_003	Soul Burn
+SD_015_003	
+SN_015_004	Lightning Thunder I
+SD_015_004	
+SN_015_005	Magnetic Shaft
+SD_015_005	
+SN_015_006	Inner Vitality II
+SD_015_006	
+SN_015_007	Daran's Breath
+SD_015_007	
+SN_015_008	Inner Vitality III
+SD_015_008	
+SN_015_009	Lightning Thunder II
+SD_015_009	
+SN_015_010	Lightning Thunder III
+SD_015_010	
+SN_015_011	Lightning Thunder IV
+SD_015_011	
+SN_015_012	Inner Vitality IV
+SD_015_012	
+SN_015_013	Inner Vitality V
+SD_015_013	
+====================================================================================
+SN_016_000	
+SD_016_000	
+SN_016_001	
+SD_016_001	
+SN_016_002	
+SD_016_002	
+SN_016_003	
+SD_016_003	
+SN_016_004	
+SD_016_004	
+SN_016_005	
+SD_016_005	
+SN_016_006	
+SD_016_006	
+SN_016_007	
+SD_016_007	
+SN_016_008	
+SD_016_008	
+SN_016_009	
+SD_016_009	
+SN_016_010	
+SD_016_010	
+SN_016_011	
+SD_016_011	
+SN_016_012	
+SD_016_012	
+SN_016_013	
+SD_016_013	
+SN_016_014	
+SD_016_014	
+SN_016_015	
+SD_016_015	
+SN_016_016	
+SD_016_016	
+SN_016_017	
+SD_016_017	
+SN_016_018	
+SD_016_018	
+SN_016_019	
+SD_016_019	
+SN_016_020	
+SD_016_020	
+SN_016_021	
+SD_016_021	
+SN_016_022	
+SD_016_022	
+SN_016_023	mugongpa
+SD_016_023	
+SN_016_024	flydragon
+SD_016_024	
+SN_016_025	knifeshot
+SD_016_025	
+SN_016_026	
+SD_016_026	
+SN_016_027	
+SD_016_027	
+SN_016_028	
+SD_016_028	
+SN_016_029	
+SD_016_029	
+SN_016_030	
+SD_016_030	
+SN_016_031	
+SD_016_031	
+SN_017_000	
+SD_017_000	
+SN_017_001	
+SD_017_001	
+SN_017_002	
+SD_017_002	
+SN_017_003	knifewind
+SD_017_003	
+SN_017_004	dokukdan
+SD_017_004	
+SN_017_005	gumhwan
+SD_017_005	
+SN_017_006	jungryungsohwan
+SD_017_006	
+SN_017_007	wheorigerang
+SD_017_007	
+SN_017_008	jesubigmuripo
+SD_017_008	
+SN_017_009	whodinimuri
+SD_017_009	
+SN_017_010	areashoteffect
+SD_017_010	
+SN_017_011	whodini
+SD_017_011	
+SN_017_012	sangsungkuk
+SD_017_012	
+SN_017_013	gijul
+SD_017_013	
+SN_017_014	downhitrate
+SD_017_014	
+SN_017_015	downattack
+SD_017_015	
+SN_017_016	dokgaru
+SD_017_016	
+SN_017_017	machinearm
+SD_017_017	
+SN_017_018	areamachinearm
+SD_017_018	
+SN_017_019	bomb
+SD_017_019	
+SN_017_020	
+SD_017_020	
+SN_017_021	
+SD_017_021	
+SN_018_000	
+SD_018_000	
+SN_018_001	
+SD_018_001	
+SN_018_002	
+SD_018_002	
+SN_018_003	
+SD_018_003	
+SN_018_004	
+SD_018_004	
+SN_018_005	
+SD_018_005	
+SN_018_006	
+SD_018_006	
+SN_018_007	
+SD_018_007	
+SN_018_008	
+SD_018_008	
+SN_018_009	
+SD_018_009	
+SN_018_010	
+SD_018_010	
+SN_018_011	
+SD_018_011	
+SN_018_012	
+SD_018_012	
+SN_018_013	
+SD_018_013	
+SN_018_014	
+SD_018_014	
+SN_018_015	
+SD_018_015	
+SN_018_016	
+SD_018_016	
+SN_018_017	
+SD_018_017	
+SN_018_018	
+SD_018_018	
+SN_018_019	
+SD_018_019	
+SN_019_000	
+SD_019_000	
+SN_019_001	
+SD_019_001	
+SN_019_002	
+SD_019_002	
+SN_019_003	
+SD_019_003	
+SN_019_004	
+SD_019_004	
+SN_019_005	
+SD_019_005	
+SN_024_000	
+SD_024_000	
+SN_024_001	
+SD_024_001	
+SN_024_002	
+SD_024_002	
+SN_024_003	
+SD_024_003	
+SN_024_004	
+SD_024_004	
+SN_024_005	
+SD_024_005	
+SN_024_006	
+SD_024_006	
+SN_024_007	
+SD_024_007	
+SN_024_008	
+SD_024_008	
+SN_024_009	
+SD_024_009	
+SN_024_010	
+SD_024_010	
+SN_024_011	
+SD_024_011	
+SN_024_012	
+SD_024_012	
+SN_024_013	
+SD_024_013	
+SN_024_014	
+SD_024_014	
+SN_024_015	
+SD_024_015	
+SN_024_016	Dark Crisis
+SD_024_016	Repelled far from Sonya and Lose HP maximum 30%
+SN_024_017	Zonk
+SD_024_017	Potion cannot be used for certain time and the attack range decreases greatly
+SN_024_018	Schizo
+SD_024_018	HP decreases in every 2 seconds for certain duration and Moving Speed Decrease
+SN_024_019	Chimera
+SD_024_019	HP falls greatly and dragged away by Sonya
+SN_024_020	Neurotoxin
+SD_024_020	Moving Speed decreases greatly and HP decreases in every 2 seconds for certain duration
+SN_024_021	Breakdown
+SD_024_021	All buffs are cancelled and trapped for certain duration.
+SN_024_022	Thunderstruck
+SD_024_022	
+SN_024_023	Dispersion
+SD_024_023	
+SN_024_024	Incapacitation
+SD_024_024	
+SN_024_025	Havoc
+SD_024_025	
+SN_024_026	Deadly Venom
+SD_024_026	
+SN_024_027	Severe Firing
+SD_024_027	
+SN_024_028	Electric Shockwave
+SD_024_028	
+SN_024_029	Fatal Venom
+SD_024_029	
+SN_024_030	Fatal Shockwave
+SD_024_030	
+SN_024_031	Blazing Anger
+SD_024_031	
+SN_024_032	Reverse changing
+SD_024_032	
+SN_024_033	Shock
+SD_024_033	
+SN_024_034	Blowing 
+SD_024_034	
+SN_024_035	Powerful shoot
+SD_024_035	
+SN_024_036	Bloodsucking
+SD_024_036	
+SN_024_037	Destruction
+SD_024_037	
+SN_024_038	Shackles
+SD_024_038	
+SN_024_039	Continues attack
+SD_024_039	
+SN_024_040	Powerful continues attack
+SD_024_040	
+SN_024_041	Fast attack
+SD_024_041	
+SN_024_042	Smashing
+SD_024_042	
+SN_024_043	Fast shooting
+SD_024_043	
+SN_024_044	Random Shoot
+SD_024_044	
+SN_024_045	Slashing
+SD_024_045	
+SN_024_046	Steel Punch 
+SD_024_046	
+SN_024_047	Energy bombarder
+SD_024_047	
+SN_024_048	Bombarder
+SD_024_048	
+SN_024_049	Pressure
+SD_024_049	
+SN_024_050	Steel sword
+SD_024_050	
+SN_024_051	Symmetrical cut
+SD_024_051	
+SN_024_052	Energy slashing
+SD_024_052	
+SN_024_053	Road of destruction
+SD_024_053	
+SN_024_054	Anger
+SD_024_054	
+SN_024_055	
+SD_024_055	
+SN_024_056	
+SD_024_056	
+SN_024_057	
+SD_024_057	
+SN_025_000	
+SD_025_000	
+SN_025_001	
+SD_025_001	
+SN_025_002	
+SD_025_002	
+SN_025_003	
+SD_025_003	
+SN_025_004	
+SD_025_004	
+SN_025_005	
+SD_025_005	
+SN_025_006	
+SD_025_006	
+SN_025_007	
+SD_025_007	
+SN_025_008	
+SD_025_008	
+SN_025_009	
+SD_025_009	
+SN_025_010	
+SD_025_010	
+SN_025_011	
+SD_025_011	
+SN_025_012	
+SD_025_012	
+SN_025_013	
+SD_025_013	
+SN_025_014	
+SD_025_014	
+SN_025_015	
+SD_025_015	
+SN_025_016	
+SD_025_016	
+SN_025_017	
+SD_025_017	
+SN_025_018	
+SD_025_018	
+SN_025_019	
+SD_025_019	
+SN_025_020	
+SD_025_020	
+SN_025_021	
+SD_025_021	
+SN_025_022	
+SD_025_022	
+SN_025_023	
+SD_025_023	
+SN_025_024	
+SD_025_024	
+SN_025_025	
+SD_025_025	
+SN_025_026	
+SD_025_026	
+SN_025_027	
+SD_025_027	
+SN_025_028	
+SD_025_028	
+SN_025_029	
+SD_025_029	
+SN_025_030	
+SD_025_030	
+SN_025_031	
+SD_025_031	
+SN_025_032	
+SD_025_032	
+SN_025_033	
+SD_025_033	
+SN_025_034	
+SD_025_034	
+SN_026_000	PET HP Recovery
+SD_026_000	More fastly Recovery HP
+SN_026_001	PET Rejuvenation
+SD_026_001	More fastly recovery HP+MP+SP
+SN_026_002	PET Attack Aid
+SD_026_002	Upgrade Attact.
+SN_026_003	PET Defense Aid
+SD_026_003	Upgrade Defense
+SN_026_004	PET Take Potion
+SD_026_004	Auto Use potion
+SN_026_005	PET Item Protection
+SD_026_005	Prevent Item.
+SN_026_006	PET Collect All
+SD_026_006	Pick up All kind's item
+SN_026_007	PET Collect Rare
+SD_026_007	Pick up Rare item of  item kinds
+SN_026_008	PET Collect Potion
+SD_026_008	PET Pick up medicines of item kind
+SN_026_009	PET Collect Gold
+SD_026_009	PET Pick up money
+SN_026_010	PET Collect Enhancer
+SD_026_010	PET Pick up Polishing items
+SN_027_000	Suicidal Explosion
+SD_027_000	
+SN_027_001	Whirlwind Slash
+SD_027_001	
+SN_027_002	obstruction
+SD_027_002	
+SN_027_003	Charging
+SD_027_003	
+SN_027_004	Approaching
+SD_027_004	
+SN_027_005	Light Wave
+SD_027_005	Meledakkan tenaga dalam untuk menyingkirkan musuh yang ada di sekitar dalam jangkauan 10~20M.
+SN_027_006	Heavy Blow
+SD_027_006	
+SN_027_007	King Crusher
+SD_027_007	
+SN_027_008	Rough Wave
+SD_027_008	
+SN_027_009	Angered Lightning Blow
+SD_027_009	
+SN_027_010	Asphyxia Gas
+SD_027_010	
+SN_027_011	Ivy
+SD_027_011	
+SN_027_012	Vicinity Slash
+SD_027_012	
+SN_027_013	Finger Laser
+SD_027_013	
+SN_027_014	Rocket Punch
+SD_027_014	
+SN_027_015	Blaster
+SD_027_015	
+SN_027_016	Hades of Ruin
+SD_027_016	
+SN_027_017	Halfmoon Wave
+SD_027_017	
+SN_027_018	Breath of Tiger
+SD_027_018	
+SN_027_019	Lightning Assault
+SD_027_019	
+SN_027_020	Angered Explosive Wave
+SD_027_020	
+SN_027_021	Blow of Soft Sword
+SD_027_021	
+SN_027_022	Transient Chain Strike
+SD_027_022	
+SN_027_023	Tsunami of Dark Light 
+SD_027_023	
+SN_027_024	Judgment
+SD_027_024	
+SN_027_025	Judgment
+SD_027_025	
+SN_027_026	Judgment
+SD_027_026	
+SN_027_027	Dogfight Test
+SD_027_027	
+SN_028_000	Push
+SD_028_000	
+SN_028_001	Pull
+SD_028_001	
+SN_028_002	Transform Trick
+SD_028_002	
+SN_028_003	Instant Dash
+SD_028_003	
+SN_028_004	Instant Rotation
+SD_028_004	
+SN_028_005	Pull and Push
+SD_028_005	
+SN_028_006	One Hit
+SD_028_006	
+SN_028_007	Critical Hit
+SD_028_007	
+SN_028_008	General Hit
+SD_028_008	
+SN_028_009	Evasion decreasing
+SD_028_009	
+SN_028_010	Immunity Decreasing
+SD_028_010	
+SN_028_011	Concentration Splitting
+SD_028_011	
+SN_028_012	Pass Out Storm
+SD_028_012	
+SN_028_013	View's Dispersion
+SD_028_013	
+SN_028_014	Incapacitation
+SD_028_014	
+SN_028_015	Spirit Posion
+SD_028_015	
+SN_028_016	Critical Cut
+SD_028_016	
+SN_028_017	Before Dead
+SD_028_017	
+SN_028_018	Critical Bite
+SD_028_018	
+SN_028_019	Strong Bite
+SD_028_019	
+SN_028_020	One Slash
+SD_028_020	
+SN_028_021	Shocking
+SD_028_021	
+SN_028_022	Strong Rejection
+SD_028_022	
+SN_028_023	Dragon King Blow
+SD_028_023	
+SN_028_024	Disabbility
+SD_028_024	
+SN_028_025	Healing Ability Decreasing
+SD_028_025	
+SN_028_026	Slower
+SD_028_026	
+SN_028_027	Deadly Needle
+SD_028_027	
+SN_028_028	View's demolition
+SD_028_028	
+SN_028_029	Neurotoxin 
+SD_028_029	
+SN_028_030	MagicAttack
+SD_028_030	
+SN_028_031	MeleeShock
+SD_028_031	
+SN_028_032	MagicShock
+SD_028_032	
+SN_028_033	MeleeSmash
+SD_028_033	
+SN_028_034	CMattackA
+SD_028_034	
+SN_028_035	CMattackB
+SD_028_035	
+SN_028_036	Thunderstruck
+SD_028_036	
+SN_028_037	DisruptSight
+SD_028_037	
+SN_028_038	Incapacitation
+SD_028_038	
+SN_028_039	Stab
+SD_028_039	
+SN_028_040	Burn
+SD_028_040	
+SN_028_041	Scorch
+SD_028_041	
+SN_028_042	Slow
+SD_028_042	
+SN_028_043	Poison
+SD_028_043	
+SN_028_044	Weaken
+SD_028_044	
+SN_029_000	Test
+SD_029_000	
+SN_029_001	Termination
+SD_029_001	
+SN_029_002	Slough
+SD_029_002	
+SN_029_003	Inhale
+SD_029_003	
+SN_029_004	Abrupt
+SD_029_004	
+SN_029_005	Mob Alight
+SD_029_005	
+SN_029_006	Mob Toxic
+SD_029_006	
+SN_029_007	Deceive
+SD_029_007	
+SN_029_008	Fake Explosion
+SD_029_008	
+SN_029_009	Night Walk
+SD_029_009	
+SN_029_010	Parasensory
+SD_029_010	
+SN_029_011	Fire Shock
+SD_029_011	
+SN_029_012	Resonance
+SD_029_012	
+SN_029_013	Resonance Temp.
+SD_029_013	
+SN_029_014	Surprise
+SD_029_014	
+SN_029_015	Hijack
+SD_029_015	
+SN_029_016	Sequel Plan
+SD_029_016	
+SN_029_017	Fluctuation
+SD_029_017	
+SN_029_018	Eagerness
+SD_029_018	
+SN_029_019	Chain Tox
+SD_029_019	
+SN_029_020	Endure
+SD_029_020	
+SN_029_021	Elastic
+SD_029_021	
+SN_029_022	Persistence
+SD_029_022	
+SN_029_023	Counter Strategy
+SD_029_023	
+SN_029_024	Caution
+SD_029_024	
+SN_029_025	Withstand
+SD_029_025	
+SN_029_026	Keen Sight
+SD_029_026	
+SN_029_027	Overminute
+SD_029_027	
+SN_029_028	Shapenning
+SD_029_028	
+SN_029_029	Inner Fire
+SD_029_029	
+SN_029_030	Heating
+SD_029_030	
+SN_029_031	Ran Style
+SD_029_031	
+SN_029_032	Inner Damage
+SD_029_032	
+SN_029_033	Teleport
+SD_029_033	
+SN_029_034	Teleport
+SD_029_034	
+SN_029_035	Teleport
+SD_029_035	
+SN_029_036	Teleport
+SD_029_036	
+SN_029_037	Protection
+SD_029_037	
+SN_029_038	Self Protection
+SD_029_038	
+SN_029_039	Transfusion
+SD_029_039	
+SN_029_040	Eyes opening
+SD_029_040	
+SN_029_041	Bulletproof
+SD_029_041	
+SN_029_042	Instant Agility
+SD_029_042	
+SN_029_043	Instant Fury
+SD_029_043	
+SN_029_044	Instant Defense
+SD_029_044	
+SN_029_045	Instant Elasticity
+SD_029_045	
+SN_029_046	Instant High Agility
+SD_029_046	
+SN_029_047	Instant High Fury
+SD_029_047	
+SN_029_048	Instant High Defense
+SD_029_048	
+SN_029_049	Instant High Elasticity
+SD_029_049	
+SN_029_050	Critical Hit
+SD_029_050	
+SN_029_051	Shock Degeneration
+SD_029_051	
+SN_029_052	High Shock Degeneration
+SD_029_052	
+SN_029_053	Critical
+SD_029_053	
+SN_029_054	Alacrity Protect
+SD_029_054	
+SN_029_055	Solar Mental
+SD_029_055	Attack Rate will be temporarily increased including Party members.
+SN_029_056	Sense of Balance
+SD_029_056	Accuracy and Attack Speed will be temporarily increased including Party members.
+SN_029_057	Lunatic Thrills
+SD_029_057	Skill Delay will be temporarily decreased including Party members.
+SN_029_058	Acute Heat
+SD_029_058	HP will be temporarily increased and Melee and Magic damage will be absorbed including Party members.
+SN_029_059	Unresponsive
+SD_029_059	
+SN_029_060	Teleport
+SD_029_060	
+SN_030_000	Fire Quake
+SD_030_000	
+SN_030_001	Sharp Arrow
+SD_030_001	
+SN_030_002	Gehanna
+SD_030_002	
+SN_030_003	Arrow's Spell
+SD_030_003	
+SN_030_004	Beam Bow
+SD_030_004	
+SN_030_005	Fire Dragon
+SD_030_005	
+SN_030_006	Fire Storm
+SD_030_006	
+SN_030_007	Vulcanus Arrow
+SD_030_007	
+SN_030_008	Crescent
+SD_030_008	
+SN_030_009	Wave Rider
+SD_030_009	
+SN_030_010	Blood Storm
+SD_030_010	
+SN_030_011	Fire Brust
+SD_030_011	
+SN_030_012	Nothern Arrow
+SD_030_012	
+SN_030_013	Apollon's Anger
+SD_030_013	
+SN_030_014	Hell Raiser
+SD_030_014	
+SN_030_015	Fire Glare
+SD_030_015	
+SN_030_016	Space Thunder
+SD_030_016	
+SN_030_017	Bloody Skull
+SD_030_017	
+SN_030_018	Shelob
+SD_030_018	
+SN_030_019	Comet Bullet
+SD_030_019	
+SN_030_020	Chemical Munition
+SD_030_020	
+SN_030_021	Poison Smoke
+SD_030_021	
+SN_030_022	Atomic Bomb
+SD_030_022	
+SN_030_023	Inter Stellar
+SD_030_023	
+SN_030_024	Gamma Shot
+SD_030_024	
+SN_030_025	Venomous
+SD_030_025	
+SN_030_026	Vertor Shot
+SD_030_026	
+SN_030_027	Nuclear Shoot
+SD_030_027	
+SN_031_000	Double Spin Kick
+SD_031_000	
+SN_031_001	Archon's Punch
+SD_031_001	
+SN_031_002	Savage Roar
+SD_031_002	
+SN_031_003	Makaze Quake
+SD_031_003	
+SN_031_004	Wind Bluster
+SD_031_004	
+SN_031_005	Dragon's Dive
+SD_031_005	
+SN_031_006	White Fireballs
+SD_031_006	
+SN_031_007	Immortal Blow
+SD_031_007	
+SN_031_008	Deadly Curses
+SD_031_008	
+SN_031_009	Frozen Iceberg
+SD_031_009	
+SN_031_010	Bloody Wheel
+SD_031_010	
+SN_031_011	Three Chain Strikes
+SD_031_011	
+SN_031_012	Solar Kick
+SD_031_012	
+SN_031_013	Upsidedown Thrower
+SD_031_013	
+SN_031_014	Electric poles
+SD_031_014	
+SN_031_015	Yellow Tremor
+SD_031_015	
+SN_031_016	Fire Ball Thruster
+SD_031_016	
+SN_031_017	Sector Slash
+SD_031_017	
+SN_031_018	Yellow Tornados
+SD_031_018	
+SN_031_019	Fatal Bladeshots
+SD_031_019	
+SN_031_020	Hurricane Blades
+SD_031_020	
+SN_031_021	Stomp Chain Attack
+SD_031_021	
+SN_031_022	Air Breaking Slash
+SD_031_022	
+SN_031_023	Air Friction Stroke
+SD_031_023	
+SN_031_024	Aura of Darkred Sun
+SD_031_024	
+SN_031_025	Golden Helices
+SD_031_025	
+SN_031_026	Blazing Inferno
+SD_031_026	
+SN_031_027	Drastic Spin
+SD_031_027	
+SN_032_000	Fury Stick
+SD_032_000	
+SN_032_001	Spirit Spell
+SD_032_001	
+SN_032_002	Dive Attack
+SD_032_002	
+SN_032_003	Earth Demolish
+SD_032_003	
+SN_032_004	Revive
+SD_032_004	
+SN_032_005	Flame Fire
+SD_032_005	
+SN_032_006	Meteor Storm
+SD_032_006	
+SN_032_007	Evocation
+SD_032_007	
+SN_032_008	Ignito
+SD_032_008	
+SN_032_009	Spirit Shock
+SD_032_009	
+SN_032_010	Taichi Stream
+SD_032_010	
+SN_032_011	Ice Piercer
+SD_032_011	
+SN_032_012	Empty Hailing
+SD_032_012	
+SN_032_013	Ice Tornado
+SD_032_013	
+SN_032_014	Missile
+SD_032_014	
+SN_032_015	Poison Blaze
+SD_032_015	
+SN_032_016	Infection
+SD_032_016	
+SN_032_017	Electric Charge
+SD_032_017	
+SN_032_018	Fire Blaze
+SD_032_018	
+SN_032_019	Smoke Strike
+SD_032_019	
+SN_032_020	Fire Whirl
+SD_032_020	
+SN_032_021	Explosive Blast
+SD_032_021	
+SN_032_022	Reversal
+SD_032_022	
+SN_032_023	Burning Life
+SD_032_023	
+SN_032_024	Puppet
+SD_032_024	
+SN_032_025	Charge Shuriken
+SD_032_025	
+SN_032_026	Shuriken Blast
+SD_032_026	
+SN_032_027	Arcane Bind
+SD_032_027	
+SN_033_000	Back Front Kick
+SD_033_000	
+SN_033_001	Blood Growth
+SD_033_001	
+SN_033_002	Hybrid Vigor
+SD_033_002	
+SN_033_003	Focused Acceleration
+SD_033_003	
+SN_033_004	Focused Marksmanship
+SD_033_004	
+SN_033_005	Focused Martial Arts
+SD_033_005	
+SN_033_006	Focused Magic Skill
+SD_033_006	
+SN_033_007	Guardian's Bless
+SD_033_007	
+SN_033_008	Bust time
+SD_033_008	
+SN_033_009	Iron Will
+SD_033_009	Move with 1 party member to the target point.
+SN_033_010	Kumora's Leap
+SD_033_010	
+SN_033_011	War Cry
+SD_033_011	
+SN_033_012	Fatal Fort
+SD_033_012	
+SN_033_013	Chain Spirit
+SD_033_013	
+SN_033_014	Titan Will
+SD_033_014	
+SN_033_015	Titan Force
+SD_033_015	
+SN_033_016	Titan's Mettle
+SD_033_016	
+SN_033_017	Titan's Arcanum
+SD_033_017	
+SN_033_018	Titan's Wisdom
+SD_033_018	
+SN_033_019	Titan's Confidence
+SD_033_019	
+SN_033_020	Titan's Determination
+SD_033_020	
+SN_034_000	Rapid Speed
+SD_034_000	
+SN_034_001	Hamstring
+SD_034_001	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_002	Physical Training
+SD_034_002	
+SN_034_003	Blinder
+SD_034_003	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_004	Anguish
+SD_034_004	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_005	Suffering
+SD_034_005	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_006	Mighty Strike
+SD_034_006	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_007	Strong Body 
+SD_034_007	
+SN_034_008	Strong Mental
+SD_034_008	
+SN_034_009	Counter Attack
+SD_034_009	
+SN_034_010	Counter Magic
+SD_034_010	
+SN_034_011	Assault Time
+SD_034_011	
+SN_034_012	Refresh
+SD_034_012	
+SN_034_013	Blinding Dust
+SD_034_013	
+SN_034_014	Intent Concentration
+SD_034_014	
+SN_034_015	Startling Twist
+SD_034_015	
+SN_034_016	Frozen Magic Attack
+SD_034_016	
+SN_034_017	Instant Resist
+SD_034_017	
+SN_034_018	Hysteric
+SD_034_018	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_019	Thrust
+SD_034_019	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_020	Iron Maiden
+SD_034_020	
+SN_034_021	Specular Surface
+SD_034_021	
+SN_034_022	Mind Training
+SD_034_022	
+SN_034_023	Overwhelm
+SD_034_023	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_024	Mind Blast
+SD_034_024	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_025	Instant Cloak
+SD_034_025	
+SN_034_026	Exhaust
+SD_034_026	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_027	Flurry
+SD_034_027	Numbers of target here show the maximum number, and they will be same as the multi skill's target number casted together.
+SN_034_028	Bunny Time
+SD_034_028	
+SN_034_029	Retaliation
+SD_034_029	
+SN_034_030	Storm Rush
+SD_034_030	
+SN_034_031	Rigid
+SD_034_031	
+SN_034_032	Rigid
+SD_034_032	
+SN_034_033	Rigid
+SD_034_033	
+SN_034_034	Mind Blast
+SD_034_034	
+SN_034_035	---------
+SD_034_035	
+SN_034_036	Self Recovery
+SD_034_036	
+SN_034_037	Battle Cry
+SD_034_037	
+SN_034_038	Divine Shield
+SD_034_038	
+SN_034_039	Intimidate
+SD_034_039	
+SN_034_040	Snare
+SD_034_040	
+SN_034_041	Vital Strike
+SD_034_041	
+SN_034_042	Reap
+SD_034_042	
+SN_034_043	Paralylze
+SD_034_043	
+SN_034_044	Visual Distraction
+SD_034_044	
+SN_034_045	Rupture
+SD_034_045	
+SN_034_046	Tear
+SD_034_046	
+SN_034_047	Frostbite
+SD_034_047	
+SN_034_048	Track Down
+SD_034_048	
+SN_034_049	Outbreak
+SD_034_049	
+SN_034_050	Divine Bless
+SD_034_050	
+SN_034_052	Sonic Craze
+SD_034_052	
+SN_034_053	Shock
+SD_034_053	Only happens when failed to reflect damage
+SN_034_054	Abrupt
+SD_034_054	
+SN_034_055	Moonlight Lunch Box (Moving Speed)
+SD_034_055	
+SN_034_056	Damage Reflection
+SD_034_056	Only reflects the attackers' damage
+SN_034_057	Reflect Stun Damage
+SD_034_057	Reflects the attackers' damage
+SN_034_058	Sudden Speed Increase
+SD_034_058	
+SN_034_059	Speed Increase
+SD_034_059	
+SN_034_060	Prevent Skill Usage
+SD_034_060	Returns the attacker's damage, skill prevention buff, potion prevention buff and buff removal
+SN_034_061	Sudden Rapid Skill
+SD_034_061	
+SN_034_062	Rapid Skill
+SD_034_062	
+SN_034_063	Potion Prevention
+SD_034_063	
+SN_034_064	Reflect All
+SD_034_064	Reflects all the attackers' damage and skill effects
+SN_034_065	Unknown Extraction
+SD_034_065	
+SN_034_066	Protective Wall
+SD_034_066	
+SN_035_000	
+SD_035_000	
+SN_035_001	
+SD_035_001	
+SN_035_002	
+SD_035_002	
+SN_035_003	
+SD_035_003	
+SN_036_000	Acid
+SD_036_000	Fires acid to deal continuous damage on target
+SN_036_001	Slow
+SD_036_001	Fires sticky liquid to slow the target down 
+SN_036_002	Tearbomb
+SD_036_002	Fires tearbomb to deal continuous damage and decrease attack power.
+SN_036_003	Venom
+SD_036_003	Deals continuous damage with toxic chemical
+SN_036_004	Poison Mist
+SD_036_004	Produce poisonous mist to deal continuous damage
+SN_036_005	Radiation
+SD_036_005	Fires radiation to deal continuous damage
+SN_036_006	Choking
+SD_036_006	Makes target very easy to receive damage.
+SN_036_007	Bleed
+SD_036_007	Creates bleeding scar on enemy.
+SN_036_008	Wildness
+SD_036_008	Created nerve spasm to deal continuous damage
+SN_036_009	Weakness
+SD_036_009	Weaken resistance and deals continuous damage
+SN_036_010	Illusion
+SD_036_010	Hallucinate the target and deals damage
+SN_036_011	Slow Area
+SD_036_011	Slows the movement while dealing continuous damage.
+SN_036_012	Flare
+SD_036_012	Fires flare to deal damage and decrease the distance to target
+SN_036_013	Corroded
+SD_036_013	Corrode equipments to decrease attack power and defense
+SN_036_014	Chemical Reaction
+SD_036_014	Attack with chemical reaction to a target
+SN_036_015	Spin Blade
+SD_036_015	Throw poisonous spinning blade to attack
+SN_036_016	Explosion Shot
+SD_036_016	Shoot and explode the chemical bomb to attack
+SN_036_017	BMP Shockwaver
+SD_036_017	Attack enemy with electric wave that back currents the bionic energy
+SN_036_018	Chemical Shell
+SD_036_018	Shoot chemical munition to surrounding enemies
+SN_036_019	Sonic Blast
+SD_036_019	Create a powerful explosion using chemical material
+SN_036_020	Lightning Blower
+SD_036_020	Create electromagnetic wave and explode it to attack
+SN_037_000	Sniper
+SD_037_000	Shoot aiming straight to attack
+SN_037_001	Virus
+SD_037_001	Infects virus to attack
+SN_037_002	Massive Power
+SD_037_002	Increase character's attack
+SN_037_003	Disaffect
+SD_037_003	Lifts all the buffs casted on the enemy while dealing damage.
+SN_037_004	Sentence
+SD_037_004	
+SN_037_005	Shock Round
+SD_037_005	Attack by creating shock wave
+SN_037_006	Cure
+SD_037_006	Lifts de-buff casted on ally 
+SN_037_007	Fury
+SD_037_007	Forbids enemy to use skills for certain time.
+SN_037_008	Vital Shot
+SD_037_008	Fires guided missile to enemies vital spot.
+SN_037_009	Toxin
+SD_037_009	Attack firing biohazard poison
+SN_037_010	Confusion
+SD_037_010	Create confusion on enemy to forbid taking potions.
+SN_037_011	Bacteria
+SD_037_011	Infects enemy to bacteria to attack.
+SN_037_012	Clash
+SD_037_012	
+SN_037_013	Electric Field
+SD_037_013	Attack firing electric field to enemy
+SN_037_014	Brain Washing
+SD_037_014	Give damage to enemy using strong vibration
+SN_037_015	Entangle
+SD_037_015	Attack with plant created with biotechnology
+SN_037_016	Ultra Violet
+SD_037_016	Attack enemy with U.V. light
+SN_037_017	Flame
+SD_037_017	Fires flame to attack
+SN_037_018	Rapid Debility
+SD_037_018	Arouse unstable bionic wave to weaken enemies rapidly.
+SN_037_019	White Hole
+SD_037_019	Throw bomb to the ground where the enemy stand and explode it so the fragment will attack enemy
+SN_037_020	Chaos Flame
+SD_037_020	Fire a powerful energy on the sitting position
+SN_037_021	Hell Inspire
+SD_037_021	Shoot powerful flame to attack
+SN_037_022	Fatal
+SD_037_022	
+SN_038_000	Plasma Shot
+SD_038_000	Attack by launching Plasma
+SN_038_001	Telescope
+SD_038_001	Equip telescope to extend the shooting range
+SN_038_002	Cannon
+SD_038_002	
+SN_038_003	Crow
+SD_038_003	
+SN_038_005	Shake
+SD_038_005	
+SN_038_006	Portal Gun Advance
+SD_038_006	
+SN_038_007	Plant Pair
+SD_038_007	
+SN_038_008	All Dare
+SD_038_008	
+SN_038_010	Pain
+SD_038_010	
+SN_038_011	Despair
+SD_038_011	
+SN_038_013	Saint Cannon
+SD_038_013	Launches Plasma Cannon from Saint Satellite.
+SN_038_014	Hydrofusion
+SD_038_014	Attack with hydrogen bomb
+SN_038_015	Machine
+SD_038_015	Attack with mini robot
+SN_038_016	Twister Shot
+SD_038_016	Fires bullet in high speed rotation to attack
+SN_038_017	Backdoor Invade
+SD_038_017	Infect enemies in front with bionic virus to paralyze.
+SN_038_018	Death Shadow
+SD_038_018	Fire virus to enemy's area and summon death shadow to give damage periodically
+SN_038_019	Science Illusion
+SD_038_019	Create a cloud in the sky to fire thunderbolt
+SN_038_020	Dark Explosion
+SD_038_020	Jump and create a bomb then fire it to the ground where enemy stand
+SN_038_021	Plasma Canon
+SD_038_021	Create huge plasma and attack
+SN_038_022	Soul Explosion
+SD_038_022	
+SN_038_023	Power Shooting
+SD_038_023	
+SN_039_000	Instant Marksmanship 
+SD_039_000	Increase character's attack
+SN_039_001	Aiming Mastery
+SD_039_001	Attack & accuracy are increased when gun is equipped
+SN_039_002	General Gun Double Shot
+SD_039_002	Shoot enemy twice in a row
+SN_039_003	Special Gun Double Shot
+SD_039_003	Shoot enemy twice in a row
+SN_039_004	Titan's Will
+SD_039_004	Increase HP
+SN_039_005	General Gun Case Shot
+SD_039_005	Shoot enemy by using case shoot
+SN_039_006	Special Gun Case Shot
+SD_039_006	Shoot enemy by using case shoot
+SN_039_007	Titan Force
+SD_039_007	Increases ones Max HP
+SN_039_008	Protection Shoot
+SD_039_008	
+SN_039_009	Focus Aim
+SD_039_009	Increase character's attack and acquired CP
+SN_039_010	Empo's Wisdom
+SD_039_010	Inherit the power of Empo the Methlan temporarily and increase Attack Power and Defense.
+SN_039_011	Titan's Vigor
+SD_039_011	Increase HP
+SN_039_012	Air Strike I
+SD_039_012	Attack with hydrogen bomb
+SN_039_013	Air Strike II
+SD_039_013	Attack from the air
+SN_039_014	Air Strike III
+SD_039_014	Attack from the air
+SN_039_015	Air Strike IV
+SD_039_015	Attack from the air
+SN_039_016	Air Strike V
+SD_039_016	Attack from the air
+SN_039_017	Air Strike VI
+SD_039_017	Attack from the air
+SN_039_018	Titan's Mettle
+SD_039_018	Increases ones Max HP
+SN_039_019	Titan's Arcanum
+SD_039_019	Increases ones Max HP
+SN_039_020	Instant Acceleration
+SD_039_020	Moving speed is increased while accuracy and evasion are decreased
+SN_039_021	Delete
+SD_039_021	
+SN_040_000	Powder Box of Attack
+SD_040_000	Attack increase %.f%% 
+SN_040_001	Powder Box of Defense
+SD_040_001	Defense increase %.f%% 
+SN_040_002	Powder Box of Accuracy
+SD_040_002	Accuracy increased by %.f 
+SN_040_003	Powder Box of Evasion
+SD_040_003	Evasion increased by %.f
+SN_040_004	Powder Can of Precision (Att+Acc)
+SD_040_004	Attack increase %.f%%, Accuracy increased by %.f 
+SN_040_005	Powder Can of Swiftness (Def+Eva)
+SD_040_005	Defense increase %.f%%, Evasion increased by %.f
+SN_040_006	Sweet Egg Soup
+SD_040_006	Attack increase %.f
+SN_040_007	Spicy Chicken Burger
+SD_040_007	Defense increase %.f
+SN_040_008	Kimchi Dumpling
+SD_040_008	Melee increase %.f, Shooting increase %.f
+SN_040_009	Spaghetti
+SD_040_009	Accuracy increase %.f, evasion increase %.f
+SN_040_010	Fried Shrimp
+SD_040_010	MP maximum amount increase %.f%%, SP maximum amount increase %.f%%
+SN_040_011	Hot Vegetables Dumpling
+SD_040_011	Attack increase %.f
+SN_040_012	Premium Lunch Box
+SD_040_012	Attack increase %.f%%, Defense increase %.f%%, HP maximum amount increase %.f%%
+SN_040_013	Hot Meat Dumpling
+SD_040_013	HP, MP, SP Recovery rate increase %.2f%%
+SN_040_014	Hot Roll Sandwich
+SD_040_014	HP Recovery amount that gained from the use of skill and potion will increase %.f
+SN_040_015	Skewered Vegetables
+SD_040_015	Attack increase %.f%% 
+SN_040_016	Kimbab
+SD_040_016	Defense increase %.f%% 
+SN_040_017	Spicy Chicken
+SD_040_017	HP maximum amount increase %.f%%
+SN_040_018	Special Lunch Box
+SD_040_018	Attack increase %.f%%, Defense increase %.f%%, HP maximum amount increase %.f%%
+SN_040_019	Curry Rice
+SD_040_019	Attack speed increase %.f%%
+SN_040_020	Bibimbab
+SD_040_020	Attack increase %.f%%, Defense increase %.f%%, HP maximum amount increase %.f%%
+SN_040_021	Delicious Lunch Box
+SD_040_021	Defense increase %.f%% 
+SN_040_022	Spicy Pork
+SD_040_022	Attack increase %.f%%, Defense increase %.f%%, HP maximum amount increase %.f%%
+SN_040_023	MP+SP Recovery Lunch Box
+SD_040_023	MP %.f%% increased, SP %.f%% increased
+SN_040_024	Warrior's Lunch Box
+SD_040_024	Attack %.f%% increased, HP %.f%% increased
+SN_040_025	Murakano's Lunch Box
+SD_040_025	HP %.f%% increased, EXP %.f%% increased
+SN_040_026	Forbidden Lunch box
+SD_040_026	HP %.f%% increased, Attack speed %.f%% increased
+SN_040_027	EXP Random Lunch Box
+SD_040_027	Acquired EXP is multipled when item used
+SN_040_028	EXP Lunch Box
+SD_040_028	EXP Rate %.f%% Increase
+SN_040_029	Attack Speed Lunch Box
+SD_040_029	Attack Speed %.f%% Increase
+SN_040_030	Movement Speed Lunch Box
+SD_040_030	Movement Speed %.f%% Increase
+SN_040_033	Murakano Blood Sample
+SD_040_033	Attack Increase %.f%%, Defense Increase %.f%% and HP Amount Increase %.f%%
+SN_040_034	Lunch Box (Att + Def)
+SD_040_034	Attack increase %.f%% Defense increase %.f%%
+SN_040_035	EXP Lunch Box
+SD_040_035	EXP Rate %.f%% Increase
+SN_040_036	Dust of magician
+SD_040_036	Attack Increase %.f%%, Defense Increase %.f%% and HP Amount Increase %.f%%
+SN_041_000	Tukran of Scientist
+SD_041_000	
+SN_041_001	Ian of Scientist
+SD_041_001	
+SN_041_002	C Robot of Scientist
+SD_041_002	
+SN_041_003	Evil Tukran of Scientist
+SD_041_003	
+SN_041_004	Vicious Ian of Scientist
+SD_041_004	
+SN_041_005	Cruel Tukran of Scientist
+SD_041_005	
+SN_041_006	Reckless Ian of Scientist
+SD_041_006	
+SN_041_007	---
+SD_041_007	
+SN_041_008	Trained Crow of Scientist
+SD_041_008	
+SN_041_009	Trained Mouse of Scientist
+SD_041_009	
+SN_041_010	Plant Experiment of Scientist
+SD_041_010	
+SN_041_011	Trained Dog of Scientist
+SD_041_011	
+SN_041_012	Brawler Friend of Scientist
+SD_041_012	
+SN_041_013	Swordsman Friend of Scientist
+SD_041_013	
+SN_041_014	Archer Friend of Scientist
+SD_041_014	
+SN_041_015	Shaman Friend of Scientist
+SD_041_015	
+SN_041_016	Scientist Friend of Scientist
+SD_041_016	
+SN_041_017	Summon Brawler Friend
+SD_041_017	Summon brawler friend to give basic damage and decrease attack & defense for 40%
+SN_041_018	Summon Swordsman Friend
+SD_041_018	Summon swordsman friend to give basic damage and decrease 12%~20% HP, 2% MP & SP
+SN_041_019	Summon Archer Friend
+SD_041_019	Summon archer friend to give basic damage and apply stunt effect
+SN_041_020	Summon Shaman Friend
+SD_041_020	Summon shaman friend to give basic damage and increase 70%~100% skill cool time, decrease 20%~40% attack speed, 20% moving speed
+SN_041_021	Summon Scientist Friend
+SD_041_021	Summon scientist friend to give basic damage and remove skill buff effect, decrease skill range for 10~14
+SN_041_022	Summon Trained Crow
+SD_041_022	Summon trained crow to give basic damage and decrease 10% attack, 10% critical hit & 20% moving speed
+SN_041_023	Summon Trained Mouse
+SD_041_023	Summon trained mouse to give basic damage and decrease 25% attack speed
+SN_041_024	Summon Plant Experiment
+SD_041_024	Summon plant experiment to give basic damage and decrease 20% moving speed, skill range for 10
+SN_041_025	Summon Trained Dog
+SD_041_025	Summon trained dog to give basic damage and decrease accuracy & evasion for 14~30, 10% HP
+SN_041_026	Summon Tukran's Friend
+SD_041_026	Summon tukran's friend to give basic damage and decrease 20% defense, create 20% critical hit
+SN_041_027	Summon Ian's Friend
+SD_041_027	Summon ian's friend to give basic damage and apply anti potion effect
+SN_041_028	B Robot of Scientist
+SD_041_028	
+SN_041_029	A Robot of Scientist
+SD_041_029	
+SN_042_000	Front Paw Strike
+SD_042_000	
+SN_042_001	Heavy Stomp
+SD_042_001	
+SN_042_002	Growling
+SD_042_002	
+SN_042_003	Tiger Roar
+SD_042_003	
+SN_042_004	Sapphire Heal
+SD_042_004	
+SN_042_005	Breathtaking Cat
+SD_042_005	
+SN_042_006	Miaow Miaow
+SD_042_006	
+SN_042_007	Cat's Meow
+SD_042_007	
+SN_042_008	Owl's Talons
+SD_042_008	
+SN_042_009	Hawk-like Beak
+SD_042_009	
+SN_042_010	Grip and Tear
+SD_042_010	
+SN_042_011	Tu-whit Tu-whoo
+SD_042_011	
+SN_042_012	Insect Snare
+SD_042_012	
+SN_042_013	Dark Clouds
+SD_042_013	
+SN_042_014	Bliss of Bubble
+SD_042_014	
+SN_042_015	Bubble Shower
+SD_042_015	
+SN_042_016	Cheer for Victory
+SD_042_016	
+SN_042_017	Giant Dice
+SD_042_017	
+SN_042_018	Cheer for Triumph
+SD_042_018	
+SN_042_019	Lightening Rod
+SD_042_019	
+SN_042_020	Foot Torture
+SD_042_020	
+SN_042_021	Gold Chest
+SD_042_021	
+SN_042_022	Surprise
+SD_042_022	
+SN_042_023	Robotic Disruptor
+SD_042_023	
+SN_042_024	Miscellaneous
+SD_042_024	
+SN_042_025	Dud Or Not
+SD_042_025	
+SN_042_026	Angry Quack Quack
+SD_042_026	
+SN_042_027	Tiger's Claw
+SD_042_027	
+SN_042_028	Cat's Scratch
+SD_042_028	
+SN_042_029	Owl's Beak
+SD_042_029	
+SN_043_000	Incision
+SD_043_000	Pound down the target
+SN_043_001	Insanity
+SD_043_001	Swing up the concentrated assassin power for explosion. "Eagerness" effect which restores HP and etc. will generated for extra.   
+SN_043_002	Punishment
+SD_043_002	Swing up the scythe to attack and decrease the effect of recovery potion.
+SN_043_003	Confrontation
+SD_043_003	Pound down on the target and draw close.
+SN_043_004	Convulsion
+SD_043_004	Haunted ghosts of scythe will be release to sweep nearby targets.
+SN_043_005	Soul Detection
+SD_043_005	Detect the enemies in cloaking mode.
+SN_043_006	Severe Traverse
+SD_043_006	Teleport to the target spot and attack.
+SN_043_007	Assimilation
+SD_043_007	Absorb the souls of targets to attack and to maximize the HP.
+SN_043_008	Awaken
+SD_043_008	Provoke targets to draw their attack.
+SN_043_009	Devastation
+SD_043_009	Dash while sweeping the dark spirits that control targets.
+SN_043_010	Demon Hunter
+SD_043_010	Separate souls out of targets for temporary to make them vulnerable.
+SN_043_011	Stigma
+SD_043_011	Chain the targets with mark of stigma to transfer the pain and extra damage between them until the mark of stigma lasts.
+SN_043_012	Transcend
+SD_043_012	Apart one's own self from the current world to become invincible.
+SN_043_013	Exoneration
+SD_043_013	Charge enemies with series of vicious attack.
+SN_043_014	Blackhole
+SD_043_014	Create reddish black swirls with a swinging of scythe to attack.
+SN_043_015	Extortion
+SD_043_015	Chain the targets with mark of stigma to transfer the pain and extra damage between them until the mark of stigma lasts.
+SN_043_016	Distortion
+SD_043_016	Teleport to the selected area, then give temporary shock to the target in the area of arrival. 
+SN_043_017	War Dance
+SD_043_017	Attacking skill fluttering like a butterfly. Avoids all sorts of attacks and sweep the surrounding enemies at the same time.
+SN_043_018	Undertaker
+SD_043_018	With the assassin's smoke screen, attack enemies while pulling down under the surface.
+SN_043_019	Purgatory
+SD_043_019	Summon the hungry decedents from the under to tie the enemies and to attack. 
+SN_043_020	Penalize
+SD_043_020	Strike scythe in the ground to attack surrounding enemies
+SN_043_021	Death Wind
+SD_043_021	Swing up the scythe to attack
+SN_043_022	Deadly Swing
+SD_043_022	Swing up the scythe and pound down the target
+SN_044_000	Deluge
+SD_044_000	Separate the weapon for consecutive stabbing
+SN_044_001	Mutilate
+SD_044_001	Slash enemies with separated weapon. Using this skill gives "Eagerness" effect for a certain duration which restores HP and Etc.
+SN_044_002	Squall
+SD_044_002	Swing wide with combined weapon to create a swirl of blades to sweep the enemies while charging forward.
+SN_044_003	Skulk
+SD_044_003	Shield with illusion to avoid enemy attack and move behind the target at instant.
+SN_044_004	Immersion
+SD_044_004	Surpass the physical limit to shorten the delay time of used skills and increase the attack power.
+SN_044_005	Tiger Claw
+SD_044_005	Rapidly approach a target and cross slash the target
+SN_044_006	Chain
+SD_044_006	Mark the enemies with the stigma that chains them all together and attack any one of them to deal damages to all of them.
+SN_044_007	Raid
+SD_044_007	Appear at the targeted area with the smoke screen and attack the enemies.
+SN_044_008	Enticement
+SD_044_008	Provoke all the nearby enemies to target oneself.
+SN_044_009	Red Storm
+SD_044_009	Hit the target area with blood lightning
+SN_044_010	Disguise
+SD_044_010	Shift one's shape into a vending machine to get out of danger 
+SN_044_011	Air Raid
+SD_044_011	Attack the target from the air. If the skill has been successfully used then the 'Sequel Plan' skill is actuated and all the skill delay time will be shortened.
+SN_044_012	Cloaking
+SD_044_012	Hid oneself. Using a skill, attacking and running will stop the cloaking effect.
+SN_044_013	Genocide
+SD_044_013	Combine the weapon and sweep the surrounding.
+SN_044_014	Enrapture
+SD_044_014	Casts illusion spell to attract the target and make them dance
+SN_044_016	Egoist
+SD_044_016	For a faster defeat, slow down the moving speed and the attack of targets and increase one's attack power.
+SN_044_017	Provocation
+SD_044_017	Teleport to a target to attack and hide. In a party, party member will be teleported together.
+SN_044_018	Demount
+SD_044_018	Rapidly approach a target and attack their mobility. If a target is on amount then it will be forced off.
+SN_044_019	Hitch
+SD_044_019	Pull surrounding targets and explode the force of Assassin.
+SN_044_020	Cyclone
+SD_044_020	Open the separated weapon wide and seep the surrounding enemies.
+SN_044_021	Pang
+SD_044_021	Throw Dual Spear to target and attack enemy in the fan shape area
+SN_044_022	Bloody Relics
+SD_044_022	Charge in upon the enemy and attack
+SN_044_023	Purple Wind
+SD_044_023	Slash dual spear side by side and attack continuosly
+SN_044_024	Bloody Relics
+SD_044_024	Charge in upon the enemy and attack
+SN_044_025	Purple Wind
+SD_044_025	Slash dual spear side by side and attack continuosly	
+SN_045_000	Standoff
+SD_045_000	Throw Shuriken to attack
+SN_045_001	Bloodshed
+SD_045_001	Make target bleeding continuously with blood poisoning. sing this skill gives "Eagerness" effect for a certain duration which restores HP and Etc.
+SN_045_002	Incineration
+SD_045_002	Shoot out artificial assassin fire to attack a target and the others in between.
+SN_045_003	Shift
+SD_045_003	Switch self and a target by teleportation to attack the surroundings. With this skill (technique), you can switch your position with other player after level 5.
+SN_045_004	Tease
+SD_045_004	Disguise instantly to trick enemies not to attack
+SN_045_005	Toxic Blow
+SD_045_005	Create toxic storm to push away and intoxicate enemies continuously.
+SN_045_006	Febrility
+SD_045_006	Attack with heat that 
+SN_045_007	Heat Wave
+SD_045_007	Surround the enemies with heat and dismiss all the favorable buffs and slows them down.
+SN_045_008	Somatoxin
+SD_045_008	Intoxicate the enemy body to reduce the HP and intoxicate them continuously.
+SN_045_009	Shadow Infection
+SD_045_009	Shift shapes of targeted enemies with special assassin skill to cause ill effects on them
+SN_045_010	Telepathy
+SD_045_010	Read the plans of surrounding enemies and take advantage. Using this skill will reduce the delay time of currently used skill by 25% 
+SN_045_011	Rendezvous
+SD_045_011	Throw explosive shuriken to attack and damage is dealt according to the ratio of one's max HP and current HP.
+SN_045_012	Smoke Screen
+SD_045_012	Avoid enemy attacks by hiding oneself in the smoke
+SN_045_013	Fireport
+SD_045_013	Teleport to a target location to attack enemies with fire spears.
+SN_045_014	Convertoxin
+SD_045_014	Spray the shape shifting poison to damage enemies.
+SN_045_015	Backflow
+SD_045_015	Unbalance the inner force of enemies to extend the delay time of used skills and reduce the recovery amount using potions.
+SN_045_016	Smoke Grenade
+SD_045_016	Explode targeted area to attack enemies and create smoke screen to hid oneself and party members temporarily.
+SN_045_017	Berserker
+SD_045_017	Sacrifice one's own blood to deal greater damage to enemies for certain duration.
+SN_045_018	Baitoxin
+SD_045_018	Explode the intoxicated bait to attack enemies and de-summon their pets 
+SN_045_020	Amplitude
+SD_045_020	Summon 8 phantom of throwing knife and attack surrounding enemies
+SN_045_021	Violet Explosion
+SD_045_021	Throw shuriken over enemy's head and create shuriken energy to attack
+SN_045_022	Waterfall 
+SD_045_022	Rotate shuriken fast to create a surf then throw it to attack
+SN_046_000	Dark Divination I
+SD_046_000	Assassin's basic skill to improve attack
+SN_046_001	Black Panther - Dash
+SD_046_001	Temporarily inherit the speed of black panther
+SN_046_003	Columnas De Fuego Ⅰ
+SD_046_003	Rise the column of fire from the ground to attack
+SN_046_004	Titan's Will
+SD_046_004	Increase HP
+SN_046_005	Titan's Force
+SD_046_005	Increase HP
+SN_046_006	Dark Divination II
+SD_046_006	Assassin's basic skill to improve attack
+SN_046_007	Columnas De Fuego Ⅱ
+SD_046_007	Rise the column of fire from the ground to attack
+SN_046_008	Titan's Vigor
+SD_046_008	Increase HP
+SN_046_009	Columnas De Fuego Ⅲ
+SD_046_009	Rise the column of fire from the ground to attack
+SN_046_010	Dragon Fire Ⅰ
+SD_046_010	Ascend the fire dragon roaming the hell to attack
+SN_046_011	Dragon Fire Ⅱ
+SD_046_011	Ascend the fire dragon roaming the hell to attack
+SN_046_012	Dragon Fire Ⅲ
+SD_046_012	Ascend the fire dragon roaming the hell to attack
+SN_046_013	Poltergeist
+SD_046_013	Inhale the souls wandering around the life to receive extra CP when hunting mobs. Plus, CP is recovered naturally in every 2 seconds for certain duration after using this skill.
+SN_046_014	Black Panther - Raid
+SD_046_014	Shift shape into black panther to charge toward enemy. Defeating an enemy using this skill will boost EXP.
+SN_046_015	Black Panther - Extortion
+SD_046_015	Instantly hide and bite the target to attack. Recovery will occur for certain rate of the damage dealt to enemy. Defeating an enemy using this skill will boost enemy.
+SN_046_016	Titan's Mettle
+SD_046_016	Increase HP
+SN_046_017	Titan's Arcanum
+SD_046_017	Increase HP
+SN_051_000	Blessing of Courage
+SD_051_000	Buff applied only when dominating the field. %.f%% Attack Power, %.f%% Defense and %.f%% HP increase. (The values are lowered for school with more students.)
+SN_051_001	Blessing of Vitality
+SD_051_001	Buff applied only when dominating the field. Moving Speed increase by %.f%% and Skill Delay decrease by %.f%%.  (The values are lowered for school with more students.)
+SN_051_002	Rebirth Blessing
+SD_051_002	When you revived, HP will recovery for %.f%% during 3 Seconds. (This buff can only be applied to user that participating in Tyranny).
+SN_051_003	Fortune of Victory
+SD_051_003	Reward Buff for the participated students of School dominated Power Plant. Rare item drop rate increase.
+SN_051_004	Luck of Victory
+SD_051_004	Reward Buff for the participated students of School dominated Power Plant. Monster item drop rate increase.
+SN_051_005	Joy of Victory
+SD_051_005	Reward Buff for the School dominated Power Plant. EXP acquired from hunting monster increased by %.f%%.
+SN_051_006	Shouts of Victory
+SD_051_006	Reward Buff for the School dominated Power Plant. Attack Power increase by %.f%%.
+SN_051_007	Passion of Victory
+SD_051_007	Reward Buff for the School dominated Power Plant. Defense increase by %.f%%.
+SN_051_008	Pleasure of Victory
+SD_051_008	Reward Buff for the School dominated Power Plant. HP+MP+SP recovery rate increase by %.2f%%.
+SN_051_009	Retrieval of Victory
+SD_051_009	Reward Buff for the participated students of School dominated Power Plant. Monster gold drop increase %.f%%.
+SN_051_010	Strength of Victory
+SD_051_010	Reward Buff for the School dominated Power Plant. HP increase by %.f%%.
+SN_051_011	Vitality of Victory
+SD_051_011	Reward Buff for the School dominated Power Plant. Moving Speed increase by %.f%%.
+SN_051_012	Energy of Victory
+SD_051_012	Reward Buff for the School dominated Power Plant. Skill Delay decrease by %.f%%.
+SN_051_013	Dialogue of Victory
+SD_051_013	Reward Buff for the School dominated Power Plant. Trade items from Dispatched Extracurricular Activities Teacher located at the center of Saint Power Plant.
+SN_052_000	
+SD_052_000	
+SN_052_001	
+SD_052_001	
+SN_052_002	
+SD_052_002	
+SN_052_003	
+SD_052_003	
+SN_052_004	
+SD_052_004	
+SN_052_005	Potion prohibited
+SD_052_005	
+SN_052_006	
+SD_052_006	
+SN_052_007	
+SD_052_007	
+SN_052_008	
+SD_052_008	
+SN_052_009	Attack +10%
+SD_052_009	Attack +10%
+SN_052_010	Attack speed +10%
+SD_052_010	Attack speed +10%
+SN_052_011	Skill cool down -5%
+SD_052_011	Skill cool down -5%
+SN_052_012	HP+MP+SP Recovery rate +1%
+SD_052_012	HP+MP+SP Recovery rate +1%
+SN_052_013	Remove general skill
+SD_052_013	
+SN_052_014	Remove buff skill
+SD_052_014	
+SN_052_015	Remove limit skill
+SD_052_015	
+SN_052_016	Remove Debuff skill
+SD_052_016	
+SN_052_017	
+SD_052_017	
+SN_052_018	Moonlight Lunch Box(Exp)
+SD_052_018	Exp increase %.f%%
+SN_052_019	Moonlight Lunch Box(Attack)
+SD_052_019	Attack increase %.f%% 
+SN_052_020	Moonlight Lunch Box(Attack Speed)
+SD_052_020	Attack speed increase %.f%%
+SN_052_021	Moonlight Lunch Box(Moving Speed)
+SD_052_021	Moving speed increase %.f%%
+SN_052_022	Transformation Potion
+SD_052_022	Transformation
+SN_052_023	Transformation Potion
+SD_052_023	Transformation
+SN_052_024	Transformation Potion
+SD_052_024	Transformation
+SN_052_025	Transformation Potion
+SD_052_025	Transformation
+SN_052_026	Transformation Potion
+SD_052_026	Transformation
+SN_052_027	Transformation Potion
+SD_052_027	Transformation
+SN_052_028	Transformation Potion
+SD_052_028	Transformation
+SN_052_029	Transformation Potion
+SD_052_029	Transformation
+SN_052_030	Attack Increase
+SD_052_030	Attack increase %.f%%
+SN_052_031	Defense Increase
+SD_052_031	Defense increase %.f%%
+SN_052_032	Accuracy Increase
+SD_052_032	Accuracy increase %.f
+SN_052_033	Evasion Increase
+SD_052_033	evasion increase %.f
+SN_052_034	Halloween Cake(Attack)
+SD_052_034	Attack increase %.f%%,Accuracy increase %.f
+SN_052_035	Halloween Cake(Defense)
+SD_052_035	Defense increase %.f%%, evasion increase %.f, Resistance +5
+SN_052_036	Halloween Cake(Exp)
+SD_052_036	Exp increase %.f%%
+SN_052_037	Pumpkin Attack
+SD_052_037	
+SN_052_039	Attack&Evasion
+SD_052_039	Attack increase %.f%% evasion increase %.f
+SN_052_040	Power of Love Lunch
+SD_052_040	
+SN_052_045	Mom's Picnic Lunch
+SD_052_045	Increase EXP rate %.f%% for 45min
+SN_052_046	Att&Acc Lunch
+SD_052_046	Attack Increase %.f%% Accuracy Increase %.f
+SN_052_047	Def&Eva lunch 
+SD_052_047	Defense Increase %.f%% Evasion Increase %.f
+SN_052_048	Crab Attack(Stun)
+SD_052_048	
+SN_052_052	Miss Scarlet's Power Lv30 ~ 130
+SD_052_052	During the buff period, mobs will drop the event items.  ※ Buff will run for 1 hour and 30 minutes.
+SN_052_053	Miss Scarlet's Power Lv131 ~ 189
+SD_052_053	During the buff period, mobs will drop the event items.  ※ Buff will run for 1 hour and 30 minutes.
+SN_052_054	Miss Scarlet's Power Lv190 ~
+SD_052_054	During the buff period, mobs will drop the event items.  ※ Buff will run for 1 hour and 30 minutes.
+SN_053_000	Super Lunch Box(A&E)
+SD_053_000	Attack increase %.f%% Exp increase %.f%% 
+SN_053_001	Super Lunch Box(D&E)
+SD_053_001	Defense increase %.f%%  Exp increase %.f%%
+SN_053_002	Power of Love Lunch Box (Pink)
+SD_053_002	Acquired EXP is multipled when item used
+SN_053_003	Power of Love Lunch Box (Blue)
+SD_053_003	Acquired EXP is multipled when item used
+SN_053_024	케이크(경험치)
+SD_053_024	경험치 %.f%% 상승
+SN_053_025	케이크(공격)
+SD_053_025	공격력 %.f%% 상승
+SN_053_026	케이크(방어)
+SD_053_026	방어력 %.f%% 상승
+SN_053_027	Att & Acc Lunch Box
+SD_053_027	Attack increase %.f%% and Accuracy increase %.f
+SN_053_028	Def & Avo Lunch Box
+SD_053_028	Defense increase %.f%% and Avoid Rate increase %.f
+SN_053_029	Blue Jelly
+SD_053_029	Attack increase %.f%% Defense increase %.f%%
+SN_053_030	Yellow Candy
+SD_053_030	Exp increase %.f%%
+SN_053_031	Comeback Attack Lunch Box
+SD_053_031	
+SN_053_032	Comeback Defense Lunch Box
+SD_053_032	
+SN_053_033	Comeback EXP Lunch Box
+SD_053_033	
+SN_053_034	Assailant Lunch Box
+SD_053_034	Attack  %.f%%  increase, EXP  %.f%% increase
+SN_053_035	Guardian Lunch Box
+SD_053_035	HP  %.f%% Increase, Defense %.f%% increase
+SN_054_000	Skill Delay Zoro
+SD_054_000	
+SN_054_003	Red Team Flag - HP increase +50%, Moving Speed limited to 30%, Unable to cast skills
+SD_054_003	
+SN_054_004	Blue Team Flag - HP increase +50%, Moving Speed limited to 30%, Unable to cast skills
+SD_054_004	
+SN_054_006	Red Team - Moving speed is limited to 80%.
+SD_054_006	
+SN_054_007	Red Team - Moving speed is limited to 80%.
+SD_054_007	
+SN_054_008	Accelerator Buff - Authentication time 50% reduced
+SD_054_008	
+SN_054_009	Accelerator Buff - Resurrection time 50% reduced
+SD_054_009	
+SN_054_010	Accelerator Buff - Obtain double points
+SD_054_010	
+SN_054_011	제어기이펙트용
+SD_054_011	
+SN_054_012	처리기이펙트용
+SD_054_012	
+SN_054_013	Enhanced Titan
+SD_054_013	HP increase buff
+SN_054_017	Field`s Blessing - HP 150% increase, MP Recovery rate 8%, SP Recovery rate 10%
+SD_054_017	
+SN_055_000	Sprint
+SD_055_000	
+SN_055_001	Shooting Star
+SD_055_001	
+SN_055_002	Lash Avoiding
+SD_055_002	
+SN_055_003	Burst
+SD_055_003	
+SN_055_004	R.I.P
+SD_055_004	
+SN_055_005	Running Away
+SD_055_005	
+SN_055_006	Cosmic Energy
+SD_055_006	
+SN_055_007	Summon Robotic Disruptor
+SD_055_007	For 2 seconds, applies the effect of 5% HP+MP+SP recovery rate, 20~40% movement speed reduction, 10~20% attack speed reduction.
+SN_055_008	Summon Miscellanous
+SD_055_008	20~60% chance to stun, 20~40% movement speed reduction, attack range reduced by 5, limit the target's sight by 50%.
+SN_056_000	Sand Dust
+SD_056_000	
+SN_056_001	Card Throw
+SD_056_001	
+SN_056_002	Flying Toy
+SD_056_002	
+SN_056_003	Fanfare
+SD_056_003	
+SN_056_004	Card Shower
+SD_056_004	
+SN_056_005	Spring Punch
+SD_056_005	
+SN_056_006	Cubic Bash
+SD_056_006	
+SN_056_007	Foot Torture
+SD_056_007	Places a trap to attack and decreases the enemy's movement speed by 10~30%.
+SN_056_008	Gold Chest
+SD_056_008	Places a gold chest that decreases enemy's defense and attack rate by 10~25%
+SN_056_009	Full House Drive
+SD_056_009	
+SN_056_010	Surprise
+SD_056_010	Places a surprise box that decreases the enemy's evasion by 20~30. The attack has 10~50% of faint effect for 3 seconds.
+SN_056_011	Psychokinesis
+SD_056_011	
+SN_056_012	Card Explosion
+SD_056_012	
+SN_056_013	Robotic Disruptor
+SD_056_013	
+SN_056_014	Balloon
+SD_056_014	
+SN_056_015	Miscellaneous
+SD_056_015	
+SN_056_016	Joker's Prank
+SD_056_016	
+SN_056_017	Dud Or Not
+SD_056_017	Places a bomb that will detonate after a certain amount of time to attack. 1.5~2 seconds of stun effect, removes buff and can pull enemies
+SN_056_018	Body Cutter
+SD_056_018	
+SN_056_019	Gold Rush
+SD_056_019	
+SN_056_020	Angry Quack Quack
+SD_056_020	Places a clockwork duck that chases and attacks the target. For 1.5 ~ 2 seconds, decreases the target's defense by 20~30% and movement speed by 100%, prevents the target's skill use and 30% skill damage.
+SN_057_000	Whipped
+SD_057_000	
+SN_057_001	Whip Slash
+SD_057_001	
+SN_057_002	Swirling Whip
+SD_057_002	
+SN_057_003	Animal Mastery
+SD_057_003	Now you can hire animals from Animal Trainer NPC at each Campus and major hunting maps.
+SN_057_004	Order: Summon
+SD_057_004	Available to summon your animal
+SN_057_005	Order: Return
+SD_057_005	Recall your animal. (Can’t be used while moving.)
+SN_057_006	Somersault Whip
+SD_057_006	
+SN_057_007	Whipper Snapper
+SD_057_007	
+SN_057_008	Taming Mastery
+SD_057_008	
+SN_057_009	Smashing Sweep
+SD_057_009	
+SN_057_011	Whip Dash
+SD_057_011	
+SN_057_012	Sonic Boom
+SD_057_012	
+SN_057_013	Cross Whip
+SD_057_013	
+SN_057_014	Rising Whip
+SD_057_014	
+SN_057_016	Deadly Snapper
+SD_057_016	
+SN_057_017	Whip Explosion
+SD_057_017	
+SN_057_018	Crescent Sweep
+SD_057_018	
+SN_057_020	Punishing Wave
+SD_057_020	
+SN_057_021	Lash Stomp
+SD_057_021	
+SN_057_023	Whipping Artist
+SD_057_023	
+SN_057_024	Animal Attack Order
+SD_057_024	Order your animal to use ordinary attack to attack the target (Can't be used while moving).
+SN_058_000	Glittering Bees
+SD_058_000	
+SN_058_001	Swarming Locusts
+SD_058_001	
+SN_058_002	Illusion Mastery
+SD_058_002	
+SN_058_003	Pigeon Wing
+SD_058_003	
+SN_058_004	Poison Bubble
+SD_058_004	
+SN_058_005	Butterfly of Joy
+SD_058_005	
+SN_058_006	Shooting Dice
+SD_058_006	
+SN_058_007	Cloning
+SD_058_007	
+SN_058_009	Butterfly of Glory
+SD_058_009	
+SN_058_010	Insect Tornado
+SD_058_010	
+SN_058_011	Dark Clouds
+SD_058_011	
+SN_058_012	Bliss of Bubble
+SD_058_012	Creates magic bubbles on the ground to give beneficial buff effects to ally. Increase defense rate by 5~10%, resistance by 10~25, detection, reflect 10~20% damage.
+SN_058_013	Falling Dice
+SD_058_013	
+SN_058_014	Bubble Shower
+SD_058_014	Places magic bubbles on the ground which will attack nearby enemies. Decrease resistance by 10~25, Increase the chance of power attack of magic attack applied to the target by 10~20% and the target will get additional 30% of damages.
+SN_058_015	Cheer for Victory
+SD_058_015	Places a magic helper on the ground to give beneficial effects to ally. Increase attack 5~10%, absorb physical damage 5~10%, Abnormal State Prevention, Detection.
+SN_058_016	Homing Bubble
+SD_058_016	
+SN_058_017	Bubble Brust
+SD_058_017	
+SN_058_018	Giant Dice
+SD_058_018	Creates magical dices to attack enemy by dropping them from the sky. Remove buff, Dismount.
+SN_058_019	Cheer for Triumph
+SD_058_019	Places a magic helper on the ground to give beneficial effects to allies. Increase HP+MP+SP change rate 0.1~0.2%, remove debuff, absorb magic damage 5~10%, increase attack speed 10~20%, detection.
+SN_058_020	Lightening Rod
+SD_058_020	Places a magic lightning rod on the ground to attack enemies. Decrease HP recovery rate by 0.1~0.2, 60~80% chance of shock effect. Increase skill delay by 10~20%, unable to use potions for 1~2 seconds.
+SN_058_021	Magicknife Illusion
+SD_058_021	
+SN_059_000	Scratch
+SD_059_000	
+SN_059_001	Titan's Will
+SD_059_001	
+SN_059_002	Bruise
+SD_059_002	
+SN_059_003	CP Wind Dust I
+SD_059_003	
+SN_059_004	Deft Hands
+SD_059_004	
+SN_059_005	Lightened
+SD_059_005	
+SN_059_006	Trumph Shield
+SD_059_006	
+SN_059_007	CP Wind Dust II
+SD_059_007	
+SN_059_008	CP Wind Dust III
+SD_059_008	
+SN_059_009	Titan Force
+SD_059_009	
+SN_059_010	Titan's Vigor
+SD_059_010	
+SN_059_011	CP Wind Dust IV
+SD_059_011	
+SN_059_012	Showtime
+SD_059_012	
+SN_059_013	Titan's Mettle
+SD_059_013	
+SN_059_014	Titan's Arcanum
+SD_059_014	
