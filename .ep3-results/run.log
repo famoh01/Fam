@@ -1,2 +1,36 @@
-unrar rc 0 
-Packed 2984 files, uncompressed 31225419 bytes, zip size 7240184
+RUN: /tmp/venv/bin/gdown https://drive.google.com/uc?id=1_caqYlRHOsTsae8W6Jv6ZmEVU8rMHMWg -O /tmp/ws-cache/workspace_part1.zip
+gdown rc= 1 stdout tail=  stderr tail= Failed to retrieve file url:
+
+	Cannot retrieve the public link of the file. You may need to change
+	the permission to 'Anyone with the link', or have had many accesses.
+	Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1_caqYlRHOsTsae8W6Jv6ZmEVU8rMHMWg
+
+but Gdown can't. Please check connections and permissions.
+
+ERROR: /tmp/ws-cache/workspace_part1.zip missing or size mismatch (exists=False, size=None, expected=74982406)
+RUN: /tmp/venv/bin/gdown https://drive.google.com/uc?id=1M2_XmPHd10xQbftXlbmmCFgeoN-1wNfo -O /tmp/ws-cache/workspace_part2.zip
+gdown rc= 1 stdout tail=  stderr tail= Using cookies from /home/runner/.cache/gdown/cookies.txt
+Failed to retrieve file url:
+
+	Cannot retrieve the public link of the file. You may need to change
+	the permission to 'Anyone with the link', or have had many accesses.
+	Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.
+
+You may still be able to access the file from the browser:
+
+	https://drive.google.com/uc?id=1M2_XmPHd10xQbftXlbmmCFgeoN-1wNfo
+
+but Gdown can't. Please check connections and permissions.
+
+ERROR: /tmp/ws-cache/workspace_part2.zip missing or size mismatch (exists=False, size=None, expected=74983653)
+ws_texts.zip size: 22 listing size: 179
+RUN: unrar x -o+ /tmp/ep3-cache/EP3.rar /tmp/ep3-work/outer/ Ran/Ran Online.zip
+unrar outer zip rc= 0 
+MiniA candidates: ['MiniA.exe']
+RUN: unrar x -o+ /tmp/ep3-cache/EP3.rar /tmp/ep3-work/outer/ Ran/CFG DATABASE GLOGICSERVER.rar
+unrar cfg rc= 0 
+Done job 5!

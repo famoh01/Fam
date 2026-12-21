@@ -1,0 +1,3 @@
+=== workspace_part1.zip: NOT A VALID ZIP (size=missing) ===
+=== workspace_part2.zip: NOT A VALID ZIP (size=missing) ===
+Extracted total_uncomp=0 into /tmp/out/ws_texts.zip size=22
