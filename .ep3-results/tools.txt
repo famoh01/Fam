@@ -1,0 +1,23 @@
+-rwxr-xr-x 1 root root     38 Feb 13  2026 /usr/bin/7z
+-rwxr-xr-x 1 root root     39 Feb 13  2026 /usr/bin/7za
+-rwxr-xr-x 1 root root     39 Feb 13  2026 /usr/bin/7zr
+lrwxrwxrwx 1 root root     23 Feb  5  2026 /usr/bin/unrar -> /etc/alternatives/unrar
+-rwxr-xr-x 1 root root 400800 Feb  5  2026 /usr/bin/unrar-nonfree
+-rwxr-xr-x 1 root root 798760 Dec 21 06:59 /usr/local/bin/rar
+-rwxr-xr-x 1 root root 441632 Dec 21 06:59 /usr/local/bin/unrar
+=== UNRAR VERSION ===
+
+UNRAR 7.23 freeware      Copyright (c) 1993-2026 Alexander Roshal
+
+Usage:     unrar <command> -<switch 1> -<switch N> <archive> <files...>
+               <@listfiles...> <path_to_extract/>
+
+<Commands>
+  e             Extract files without archived paths
+  l[t[a],b]     List archive contents [technical[all], bare]
+  p             Print file to stdout
+  t             Test archive files
+  v[t[a],b]     Verbosely list archive contents [technical[all],bare]
+  x             Extract files with full path
+
+<Switches>
