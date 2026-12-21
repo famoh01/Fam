@@ -1,4 +1,4 @@
-import os, subprocess, zipfile, collections, gzip, shutil
+import os, subprocess, zipfile, shutil, re, pathlib
 
 OUT = '/tmp/out'
 os.makedirs(OUT, exist_ok=True)
@@ -9,35 +9,76 @@ def run(cmd):
     r = subprocess.run(cmd, capture_output=True)
     print('rc=', r.returncode, flush=True)
     if r.returncode != 0:
-        print('stderr:', r.stderr.decode('utf-8', 'replace')[-2000:], flush=True)
+        print('stderr:', r.stderr.decode('utf-8', 'replace')[-1500:], flush=True)
     return r
 
-def maybe_gz(path, thresh=2_000_000):
-    sz = os.path.getsize(path)
-    if sz > thresh:
-        gz = path + '.gz'
-        with open(path, 'rb') as f, gzip.open(gz, 'wb') as g:
-            g.write(f.read())
-        os.remove(path)
-        print(f'gzipped {path}: {sz} -> {os.path.getsize(gz)}', flush=True)
-
+# 1. Extract outer small files (inner rars except Ran Online.zip and เครื่องมือ.zip)
 outer_dir = '/tmp/ep3-work/outer'
 os.makedirs(outer_dir, exist_ok=True)
-r = run(['unrar', 'x', '-o+', EP3, outer_dir + '/'])
-open(os.path.join(OUT, 'outer_extract.log'), 'wb').write(r.stdout[-200000:] + b'\n' + r.stderr)
-
+run(['unrar', 'x', '-o+', EP3, outer_dir + '/',
+     'Ran/CFG DATABASE GLOGICSERVER.rar',
+     'Ran/GMC EP11 ใช้ตัวนี้.rar',
+     'Ran/patch.rar',
+     'Ran/ล้างข้อมูล sql.txt'])
 ran_dir = os.path.join(outer_dir, 'Ran')
 if not os.path.isdir(ran_dir):
     ran_dir = outer_dir
-    for root, dirs, files in os.walk(outer_dir):
-        if any('Ran Online.zip' == fn or fn.endswith('.rar') for fn in files):
-            ran_dir = root
-            break
-print('ran_dir =', ran_dir, 'contents:', os.listdir(ran_dir), flush=True)
 
+# extract inner CFG rar
+cfg_dest = '/tmp/ep3-work/cfg'
+os.makedirs(cfg_dest, exist_ok=True)
 for fn in os.listdir(ran_dir):
-    if fn.endswith('sql.txt'):
-        shutil.copy(os.path.join(ran_dir, fn), os.path.join(OUT, 'sql_clean.txt'))
+    if fn.startswith('CFG DATABASE') and fn.endswith('.rar'):
+        run(['unrar', 'x', '-o+', os.path.join(ran_dir, fn), cfg_dest + '/'])
+
+# copy both glogicserver.rcc and RanGame1.bak from CFG
+for root, dirs, files in os.walk(cfg_dest):
+    for name in files:
+        full = os.path.join(root, name)
+        if name.lower() == 'glogicserver.rcc':
+            shutil.copy(full, os.path.join(OUT, 'glogicserver_from_cfg.rcc'))
+        if name.lower() == 'rangame1.bak':
+            shutil.copy(full, os.path.join(OUT, 'RanGame1_from_cfg.bak'))
+
+# 2. From outer EP3.rar, extract Database ล่าสุด sql2008r2.rar too so we can get latest RanGame1.bak
+os.makedirs('/tmp/ep3-work/dbz', exist_ok=True)
+for fn in os.listdir(ran_dir):
+    if fn.startswith('Database') and fn.endswith('.rar'):
+        dbdest = '/tmp/ep3-work/dbz'
+        run(['unrar', 'x', '-o+', os.path.join(ran_dir, fn), dbdest + '/'])
+        for root, dirs, files in os.walk(dbdest):
+            for name in files:
+                if name.lower() == 'rangame1.bak':
+                    shutil.copy(os.path.join(root, name), os.path.join(OUT, 'RanGame1_from_latestdb.bak'))
+
+# 3. Extract targeted entries from Ran/Ran Online.zip (need extract from outer RAR first? No - Ran Online.zip is inside outer RAR!)
+# Check if Ran Online.zip is already on disk; if not extract it from outer RAR
+ron_zip_path = None
+for root, dirs, files in os.walk(outer_dir):
+    for fn in files:
+        if fn.endswith('.zip') and fn.startswith('Ran Online'):
+            ron_zip_path = os.path.join(root, fn)
+if not ron_zip_path:
+    # find member path
+    lres = run(['unrar', 'lb', EP3])
+    member = None
+    for line in lres.stdout.decode('utf-8', 'replace').splitlines():
+        if line.strip().endswith('Ran Online.zip'):
+            member = line.strip()
+            break
+    print('Extracting Ran Online.zip member:', member, flush=True)
+    if member:
+        run(['unrar', 'x', '-o+', EP3, member, outer_dir + '/'])
+        cand = os.path.join(outer_dir, member)
+        if os.path.exists(cand):
+            ron_zip_path = cand
+        else:
+            for root, dirs, files in os.walk(outer_dir):
+                for fn in files:
+                    if fn == 'Ran Online.zip':
+                        ron_zip_path = os.path.join(root, fn)
+
+print('ron_zip_path =', ron_zip_path, flush=True)
 
 def zip_decode_name(info):
     raw_name = info.filename
@@ -51,66 +92,88 @@ def zip_decode_name(info):
             try:
                 return b.decode('cp874')
             except Exception:
-                return b.decode('cp1252', 'replace')
+                return raw_name
     except Exception:
         return raw_name
 
-def list_zip(zpath, base_name):
-    z = zipfile.ZipFile(zpath)
-    infos = z.infolist()
-    lines = []
-    top = collections.defaultdict(lambda: [0, 0])
-    ext = collections.Counter()
-    for inf in infos:
-        name = zip_decode_name(inf)
-        lines.append(f"{inf.file_size}\t{inf.compress_size}\t{name}")
-        parts = name.replace('\\', '/').strip('/').split('/')
-        t = parts[0] if len(parts) <= 2 else '/'.join(parts[:2])
-        top[t][0] += 1
-        top[t][1] += inf.file_size
+if ron_zip_path:
+    z = zipfile.ZipFile(ron_zip_path)
+    for info in z.infolist():
+        name = zip_decode_name(info).replace('\\', '/')
+        low = name.lower()
+        want = (
+            low.startswith('data/glogic/') or
+            low.startswith('data/glogicserver/') or
+            low.startswith('data/gui/') or
+            ('/' not in low.strip('/') and low.endswith(('.ini', '.bat', '.txt', '.bin')))
+        )
+        if want and not info.is_dir():
+            data = z.read(info)
+            outp = os.path.join(OUT, 'client_data', name)
+            os.makedirs(os.path.dirname(outp), exist_ok=True)
+            with open(outp, 'wb') as f:
+                f.write(data)
+    # also copy MiniA.exe? no, keep small for now
+
+# 4. Extract source zip from outer (61.5MB compressed) - extract it then pick source files
+src_zip_path = None
+lres = run(['unrar', 'lb', EP3])
+for line in lres.stdout.decode('utf-8', 'replace').splitlines():
+    if line.strip().endswith('.zip') and 'Ran Online' not in line and not line.strip().endswith('.'):
+        print('zip member:', line.strip(), flush=True)
+        if line.strip().endswith('.zip') and 'Ran Online.zip' not in line:
+            run(['unrar', 'x', '-o+', EP3, line.strip(), outer_dir + '/'])
+            cand = os.path.join(outer_dir, line.strip())
+            if os.path.exists(cand):
+                src_zip_path = cand
+
+print('src_zip_path =', src_zip_path, flush=True)
+if src_zip_path and os.path.exists(src_zip_path):
+    z = zipfile.ZipFile(src_zip_path)
+    keep_prefixes = ('fieldserver/', 'agentserver/', 'loginserver/', 'sessionserver/', 'cryptionrcc/', 'emulator/', 'basic/', 'netserverlib/', 'ranmanager/')
+    keywords = ('drop', 'itemedit', 'mobnpcedit')
+    src_count = 0
+    for info in z.infolist():
+        name = zip_decode_name(info).replace('\\', '/')
+        low = name.lower()
+        if info.is_dir(): continue
         e = os.path.splitext(name)[1].lower()
-        ext[e] += 1
-    with open(os.path.join(OUT, base_name + '_paths.txt'), 'w', encoding='utf-8') as f:
-        f.write('\n'.join(lines) + '\n')
-    maybe_gz(os.path.join(OUT, base_name + '_paths.txt'))
-    with open(os.path.join(OUT, base_name + '_summary.txt'), 'w', encoding='utf-8') as f:
-        f.write(f'Entries: {len(infos)}\nTotal uncompressed: {sum(i.file_size for i in infos):,}\n\nTop folders:\n')
-        for k, (cnt, sz) in sorted(top.items(), key=lambda x: -x[1][1]):
-            f.write(f'{sz:15,d}  {cnt:7d} files  {k}\n')
-        f.write('\nExtensions:\n')
-        for e, c in ext.most_common(80):
-            f.write(f'{e or "(none)"}: {c}\n')
+        if e not in ('.cpp', '.h', '.c', '.inl', '.txt', '.ini', '.rc', '.bat', '.md'):
+            continue
+        if any(low.startswith(p) for p in keep_prefixes) or any(k in low for k in keywords):
+            if 'boost' in low or '/debug/' in low or '/release' in low: continue
+            if info.file_size > 2_000_000: continue
+            outp = os.path.join(OUT, 'src', name)
+            os.makedirs(os.path.dirname(outp), exist_ok=True)
+            with open(outp, 'wb') as f:
+                f.write(z.read(info))
+            src_count += 1
+    print('source files saved:', src_count, flush=True)
 
-small_rars = []
-for fn in sorted(os.listdir(ran_dir)):
-    fp = os.path.join(ran_dir, fn)
-    if fn.lower().endswith('.rar') and os.path.isfile(fp) and os.path.getsize(fp) < 100_000_000:
-        small_rars.append((fn, fp))
-    elif fn.lower().endswith('.zip'):
-        list_zip(fp, fn.replace('.zip', ''))
+# 5. Search .bak files for table/procedure strings relating to Drop/Item/Server
+def extract_strings(b, minlen=4):
+    res = []
+    # ascii
+    for m in re.finditer(rb'[\x20-\x7e]{%d,}' % minlen, b):
+        res.append(m.group(0).decode('ascii'))
+    # utf-16le ascii-range
+    for m in re.finditer(rb'(?:[\x20-\x7e]\x00){%d,}' % minlen, b):
+        res.append(m.group(0).decode('utf-16le'))
+    return res
 
-manifest_lines = []
-text_exts = {'.txt', '.ini', '.cfg', '.conf', '.sql', '.xml', '.json', '.csv', '.bat', '.cmd', '.php', '.asp', '.aspx', '.htm', '.html', '.js', '.lua', '.reg', '.inf', '.md', '.list', '.log'}
+for tag in ('RanGame1_from_cfg.bak', 'RanGame1_from_latestdb.bak'):
+    p = os.path.join(OUT, tag)
+    if os.path.exists(p):
+        b = open(p, 'rb').read()
+        strs = extract_strings(b)
+        # table definitions & drop mentions
+        interesting = set()
+        for s in strs:
+            if re.search(r'drop|item|server|monster|service_provider|server_name', s, re.I):
+                interesting.add(s[:300])
+        with open(os.path.join(OUT, tag + '.strings.txt'), 'w', encoding='utf-8') as f:
+            for s in sorted(interesting)[:20000]:
+                f.write(s + '\n')
+        print(tag, 'matched strings:', len(interesting), flush=True)
 
-for idx, (fn, fp) in enumerate(small_rars):
-    tag = f'rar{idx}'
-    lres = run(['unrar', 'l', fp])
-    open(os.path.join(OUT, f'{tag}_listing.txt'), 'wb').write(lres.stdout)
-    dest = f'/tmp/ep3-work/{tag}'
-    os.makedirs(dest, exist_ok=True)
-    run(['unrar', 'x', '-o+', fp, dest + '/'])
-    manifest_lines.append(f'=== {tag}: {fn} ===')
-    for root, dirs, files in os.walk(dest):
-        for name in sorted(files):
-            full = os.path.join(root, name)
-            rel = os.path.relpath(full, dest)
-            sz = os.path.getsize(full)
-            manifest_lines.append(f'{sz:12d}  {tag}/{rel}')
-            e = os.path.splitext(name)[1].lower()
-            if sz < 5_000_000 and (e in text_exts or e == ''):
-                outpath = os.path.join(OUT, 'inner_files', tag, rel)
-                os.makedirs(os.path.dirname(outpath), exist_ok=True)
-                shutil.copy(full, outpath)
-
-open(os.path.join(OUT, 'inner_manifest.txt'), 'w', encoding='utf-8').write('\n'.join(manifest_lines) + '\n')
-print('DONE JOB2', flush=True)
+print('DONE JOB3', flush=True)
