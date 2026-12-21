@@ -1,0 +1,81 @@
+name: EP3 job runner
+on:
+  push:
+    branches:
+      - arena/cbbbdff3-fam
+    paths:
+      - 'ep3-job-trigger/**'
+permissions:
+  contents: write
+concurrency:
+  group: ep3-job-runner
+  cancel-in-progress: false
+
+jobs:
+  run-job:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout session branch
+        uses: actions/checkout@v4
+        with:
+          ref: arena/cbbbdff3-fam
+          fetch-depth: 1
+
+      - name: Install RAR tools and Python helpers
+        run: |
+          set -e
+          sudo apt-get update || true
+          sudo apt-get install -y unrar p7zip-full unzip zip || true
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install -q gdown requests
+          mkdir -p /tmp/out /tmp/ep3-work /tmp/ep3-cache
+
+      - name: Restore EP3.rar cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/ep3-cache/EP3.rar
+          key: ep3-rar-11svGpon4LQqsXknQ9BnnR0Urn-5mUYOu-1854539223-v1
+
+      - name: Ensure EP3.rar exists
+        run: |
+          set -e
+          EXPECT=1854539223
+          FILE=/tmp/ep3-cache/EP3.rar
+          if [ ! -f "$FILE" ] || [ "$(stat -c %s "$FILE")" != "$EXPECT" ]; then
+            rm -f "$FILE"
+            /tmp/venv/bin/gdown "https://drive.google.com/uc?id=11svGpon4LQqsXknQ9BnnR0Urn-5mUYOu" -O "$FILE"
+          fi
+          SIZE=$(stat -c %s "$FILE")
+          echo "EP3.rar size: $SIZE"
+          [ "$SIZE" = "$EXPECT" ]
+
+      - name: Run job script
+        run: |
+          mkdir -p /tmp/out
+          set +e
+          /tmp/venv/bin/python ep3-job-trigger/run_job.py > /tmp/out/run.log 2>&1
+          RC=$?
+          set -e
+          echo "$RC" > /tmp/out/exitcode.txt
+          cat /tmp/out/run.log | tail -120
+          echo "job exit code: $RC"
+
+      - name: Publish results back to session branch
+        if: always()
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/preserve
+          cp -r /tmp/out/. /tmp/preserve/
+          git fetch origin arena/cbbbdff3-fam
+          git reset --hard origin/arena/cbbbdff3-fam
+          rm -rf .ep3-results
+          mkdir -p .ep3-results
+          cp -r /tmp/preserve/. .ep3-results/
+          find .ep3-results -type f -size +45M -print -delete > /tmp/removed_big.txt
+          cat /tmp/removed_big.txt > .ep3-results/removed_big_files.txt || true
+          git add .ep3-results
+          git commit -m "chore(ep3): publish job results" || echo "no changes"
+          git push origin HEAD:refs/heads/arena/cbbbdff3-fam
