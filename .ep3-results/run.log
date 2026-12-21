@@ -1,19 +1,2 @@
-+ unrar x -o+ /tmp/ep3-cache/EP3.rar /tmp/ep3-work/outer/ Ran/CFG DATABASE GLOGICSERVER.rar Ran/GMC EP11 ใช้ตัวนี้.rar Ran/patch.rar Ran/ล้างข้อมูล sql.txt
-rc= 0
-+ unrar x -o+ /tmp/ep3-work/outer/Ran/CFG DATABASE GLOGICSERVER.rar /tmp/ep3-work/cfg/
-rc= 0
-+ unrar lb /tmp/ep3-cache/EP3.rar
-rc= 0
-Extracting Ran Online.zip member: Ran/Ran Online.zip
-+ unrar x -o+ /tmp/ep3-cache/EP3.rar Ran/Ran Online.zip /tmp/ep3-work/outer/
-rc= 0
-ron_zip_path = /tmp/ep3-work/outer/Ran/Ran Online.zip
-+ unrar lb /tmp/ep3-cache/EP3.rar
-rc= 0
-zip member: Ran/ซอสโคด.zip
-+ unrar x -o+ /tmp/ep3-cache/EP3.rar Ran/ซอสโคด.zip /tmp/ep3-work/outer/
-rc= 0
-src_zip_path = /tmp/ep3-work/outer/Ran/ซอสโคด.zip
-source files saved: 460
-RanGame1_from_cfg.bak matched strings: 142
-DONE JOB3
+unrar rc 0 
+Packed 2984 files, uncompressed 31225419 bytes, zip size 7240184
