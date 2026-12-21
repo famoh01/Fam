@@ -1460,3 +1460,6 @@ def run_build_and_package(client_files, out_dir):
     package_outputs(files_out, st, out_dir)
     print('All packaging done successfully ->', out_dir, flush=True)
     return 0
+
+if __name__ == '__main__':
+    sys.exit(main())
