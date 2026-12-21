@@ -1,0 +1,30 @@
+Using cached EP3.rar at /tmp/ep3-cache/EP3.rar (1854539223 bytes)
+Listing members of EP3.rar with: /usr/bin/unrar
+Extracting ONLY inner member: Ran/Ran Online.zip
+Read inner client member data/glogic/glogic.rcc (1889586 bytes)
+Read inner client member data/glogicserver/glogicserver.rcc (283045 bytes)
+Read inner client member data/gui/gameextext.xml (45795 bytes)
+Read inner client member config.ini (432 bytes)
+Read inner client member param.ini (1124 bytes)
+Input MD5 glogic.rcc=e97f972a6fd5eaafbb1ba39c5e28334b size=1889586
+Input MD5 glogicserver.rcc=fe11c689fca38b794bd851f54be316f2 size=283045
+item.isf records=10405 max(wReqLevelDW)=200 max(wReqLevelUP)=195
+item.isf OK: moved 631 Extreme-only items (equip 542, gun skillbooks 73, gun grenades 16) to unused pool 1900; all 10405 records kept; byte length unchanged.
+default.charclass OK: wMAX_LEVEL & wMAX_EXTREME_LEVEL 210 -> 200 (ver=5).
+Inven_Helper_3.crowsale OK: 10 resist-ore slots replaced with allowed 4 ores (11/0, 11/1, 11/4, 11/6 cycling), positions & counts unchanged.
+databall3.crowsale OK: commented 4 non-4 ore lines [(190, 1), (190, 2), (190, 40), (190, 41)]; active cInventory rows now 23 of original 27 (all same param count 11).
+Shops check OK: scanned 144 .crowsale files; ONLY emtype==6 sold by NPCs = [((11, 0), 3), ((11, 1), 3), ((11, 4), 2), ((11, 6), 2)].
+crow.mnsf OK: crows=1098, mob-used genitem files present=154, mob-used qtgenitem present=32, direct wgir>0 NIDs=17
+.genitem OK: commented 207 ITEMSPEC lines across 188/283 .genitem files (sizes & ver=4/5 preserved: {5: 264, 4: 19}).
+  Lines commented (all 283 files, by pool): {100: 2, 196: 161, 475: 4, 481: 5, 482: 3, 601: 9, 602: 5, 610: 14, 611: 2, 616: 1, 617: 1}
+  Lines commented (on 154 mob-used files, by pool): {100: 1, 196: 107, 475: 2, 481: 2, 601: 7, 602: 3, 610: 14, 611: 2, 616: 1, 617: 1}
+MOB-DROP CLOSURE simulation AFTER patch: emtype==6 ores = [(11, 0), (11, 1), (11, 4), (11, 6)], Extreme-only (GLCC_EXTREME only) items = 0
+Spec 191 kept: 136 active lines on 133 mob files. Spec 198 kept: 21 active lines on 21 mob files.
+Max level spec check: pools remaining non-1900 with items: 228
+gameextext.xml OK: SERVER_NAME Index="0" "Harajuku" -> "Ran Online EP3" (indices 1..9 & SERVER_CHANNEL untouched).
+config.ini OK: [title] title -> Ran Online EP3; all URLs preserved byte-identical.
+param.ini Title patch self-test OK (in memory only; Title updated and all preceding settings kept byte-identical).
+Standalone patch_param_title.py self-test (in-memory) PASSED and equals core patcher byte-for-byte.
+Wrote deliverable /tmp/out/Ran_Online_EP3_Patch.zip (4011776 bytes)
+Wrote deliverable /tmp/out/README_ติดตั้งแพตช์.txt (73146 bytes)
+All packaging done successfully -> /tmp/out
